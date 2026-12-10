@@ -1,0 +1,5189 @@
+{
+ "_meta": {
+  "name": "The Academic Grinch rules",
+  "author": "Mason Carter",
+  "site": "https://www.authormasoncarter.com",
+  "credit": "Rules by Mason Carter | Author (authormasoncarter.com)",
+  "license": "Free to use with attribution: keep this credit and link to https://www.authormasoncarter.com wherever the rules are used."
+ },
+ "version": "1.0.0",
+ "categories": {
+  "spelling": {
+   "label": "Spelling",
+   "colour": "#7a4e86",
+   "docxHighlight": "red"
+  },
+  "grammar": {
+   "label": "Grammar",
+   "colour": "#b3261e",
+   "docxHighlight": "yellow"
+  },
+  "academic": {
+   "label": "Academic language",
+   "colour": "#9a5b13",
+   "docxHighlight": "cyan"
+  },
+  "style": {
+   "label": "Style",
+   "colour": "#2f6f5e",
+   "docxHighlight": "green"
+  }
+ },
+ "wordRules": [
+  {
+   "wrong": "seperate",
+   "fix": "separate",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is separate."
+  },
+  {
+   "wrong": "occured",
+   "fix": "occurred",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is occurred."
+  },
+  {
+   "wrong": "recieve",
+   "fix": "receive",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is receive."
+  },
+  {
+   "wrong": "adress",
+   "fix": "address",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is address."
+  },
+  {
+   "wrong": "goverment",
+   "fix": "government",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is government."
+  },
+  {
+   "wrong": "enviroment",
+   "fix": "environment",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is environment."
+  },
+  {
+   "wrong": "writting",
+   "fix": "writing",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is writing."
+  },
+  {
+   "wrong": "grammer",
+   "fix": "grammar",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is grammar."
+  },
+  {
+   "wrong": "langauge",
+   "fix": "language",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is language."
+  },
+  {
+   "wrong": "teh",
+   "fix": "the",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is the."
+  },
+  {
+   "wrong": "happend",
+   "fix": "happened",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is happened."
+  },
+  {
+   "wrong": "neccessary",
+   "fix": "necessary",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is necessary."
+  },
+  {
+   "wrong": "accomodate",
+   "fix": "accommodate",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is accommodate."
+  },
+  {
+   "wrong": "existance",
+   "fix": "existence",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is existence."
+  },
+  {
+   "wrong": "independant",
+   "fix": "independent",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is independent."
+  },
+  {
+   "wrong": "publically",
+   "fix": "publicly",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is publicly."
+  },
+  {
+   "wrong": "basicly",
+   "fix": "basically",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is basically."
+  },
+  {
+   "wrong": "definately",
+   "fix": "definitely",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is definitely."
+  },
+  {
+   "wrong": "embarass",
+   "fix": "embarrass",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is embarrass."
+  },
+  {
+   "wrong": "equiptment",
+   "fix": "equipment",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is equipment."
+  },
+  {
+   "wrong": "experiance",
+   "fix": "experience",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is experience."
+  },
+  {
+   "wrong": "familar",
+   "fix": "familiar",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is familiar."
+  },
+  {
+   "wrong": "finaly",
+   "fix": "finally",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is finally."
+  },
+  {
+   "wrong": "forein",
+   "fix": "foreign",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is foreign."
+  },
+  {
+   "wrong": "fourty",
+   "fix": "forty",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is forty."
+  },
+  {
+   "wrong": "freind",
+   "fix": "friend",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is friend."
+  },
+  {
+   "wrong": "happyness",
+   "fix": "happiness",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is happiness."
+  },
+  {
+   "wrong": "immediatly",
+   "fix": "immediately",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is immediately."
+  },
+  {
+   "wrong": "knowlege",
+   "fix": "knowledge",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is knowledge."
+  },
+  {
+   "wrong": "libary",
+   "fix": "library",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is library."
+  },
+  {
+   "wrong": "maintanance",
+   "fix": "maintenance",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is maintenance."
+  },
+  {
+   "wrong": "millenium",
+   "fix": "millennium",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is millennium."
+  },
+  {
+   "wrong": "noticable",
+   "fix": "noticeable",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is noticeable."
+  },
+  {
+   "wrong": "occassion",
+   "fix": "occasion",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is occasion."
+  },
+  {
+   "wrong": "posession",
+   "fix": "possession",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is possession."
+  },
+  {
+   "wrong": "preferance",
+   "fix": "preference",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is preference."
+  },
+  {
+   "wrong": "probaly",
+   "fix": "probably",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is probably."
+  },
+  {
+   "wrong": "refering",
+   "fix": "referring",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is referring."
+  },
+  {
+   "wrong": "rember",
+   "fix": "remember",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is remember."
+  },
+  {
+   "wrong": "requirment",
+   "fix": "requirement",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is requirement."
+  },
+  {
+   "wrong": "rythm",
+   "fix": "rhythm",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is rhythm."
+  },
+  {
+   "wrong": "similiar",
+   "fix": "similar",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is similar."
+  },
+  {
+   "wrong": "speach",
+   "fix": "speech",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is speech."
+  },
+  {
+   "wrong": "succesful",
+   "fix": "successful",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is successful."
+  },
+  {
+   "wrong": "tendancy",
+   "fix": "tendency",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is tendency."
+  },
+  {
+   "wrong": "tommorow",
+   "fix": "tomorrow",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is tomorrow."
+  },
+  {
+   "wrong": "truely",
+   "fix": "truly",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is truly."
+  },
+  {
+   "wrong": "unforseen",
+   "fix": "unforeseen",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is unforeseen."
+  },
+  {
+   "wrong": "untill",
+   "fix": "until",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is until."
+  },
+  {
+   "wrong": "usefull",
+   "fix": "useful",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is useful."
+  },
+  {
+   "wrong": "vaccuum",
+   "fix": "vacuum",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is vacuum."
+  },
+  {
+   "wrong": "wierd",
+   "fix": "weird",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is weird."
+  },
+  {
+   "wrong": "writen",
+   "fix": "written",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is written."
+  },
+  {
+   "wrong": "yeild",
+   "fix": "yield",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is yield."
+  },
+  {
+   "wrong": "absense",
+   "fix": "absence",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is absence."
+  },
+  {
+   "wrong": "acheive",
+   "fix": "achieve",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is achieve."
+  },
+  {
+   "wrong": "arguement",
+   "fix": "argument",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is argument."
+  },
+  {
+   "wrong": "begining",
+   "fix": "beginning",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is beginning."
+  },
+  {
+   "wrong": "beleive",
+   "fix": "believe",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is believe."
+  },
+  {
+   "wrong": "calender",
+   "fix": "calendar",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is calendar."
+  },
+  {
+   "wrong": "cemetary",
+   "fix": "cemetery",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is cemetery."
+  },
+  {
+   "wrong": "changable",
+   "fix": "changeable",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is changeable."
+  },
+  {
+   "wrong": "collegue",
+   "fix": "colleague",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is colleague."
+  },
+  {
+   "wrong": "comming",
+   "fix": "coming",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is coming."
+  },
+  {
+   "wrong": "commited",
+   "fix": "committed",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is committed."
+  },
+  {
+   "wrong": "completly",
+   "fix": "completely",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is completely."
+  },
+  {
+   "wrong": "concious",
+   "fix": "conscious",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is conscious."
+  },
+  {
+   "wrong": "dissapear",
+   "fix": "disappear",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is disappear."
+  },
+  {
+   "wrong": "dissapoint",
+   "fix": "disappoint",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is disappoint."
+  },
+  {
+   "wrong": "exagerate",
+   "fix": "exaggerate",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is exaggerate."
+  },
+  {
+   "wrong": "excellant",
+   "fix": "excellent",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is excellent."
+  },
+  {
+   "wrong": "florescent",
+   "fix": "fluorescent",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is fluorescent."
+  },
+  {
+   "wrong": "forseeable",
+   "fix": "foreseeable",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is foreseeable."
+  },
+  {
+   "wrong": "guage",
+   "fix": "gauge",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is gauge."
+  },
+  {
+   "wrong": "harrass",
+   "fix": "harass",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is harass."
+  },
+  {
+   "wrong": "humerous",
+   "fix": "humorous",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is humorous."
+  },
+  {
+   "wrong": "interupt",
+   "fix": "interrupt",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is interrupt."
+  },
+  {
+   "wrong": "miniscule",
+   "fix": "minuscule",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is minuscule."
+  },
+  {
+   "wrong": "mispell",
+   "fix": "misspell",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is misspell."
+  },
+  {
+   "wrong": "omision",
+   "fix": "omission",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is omission."
+  },
+  {
+   "wrong": "oppurtunity",
+   "fix": "opportunity",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is opportunity."
+  },
+  {
+   "wrong": "parlament",
+   "fix": "parliament",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is parliament."
+  },
+  {
+   "wrong": "persistant",
+   "fix": "persistent",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is persistent."
+  },
+  {
+   "wrong": "posess",
+   "fix": "possess",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is possess."
+  },
+  {
+   "wrong": "prefered",
+   "fix": "preferred",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is preferred."
+  },
+  {
+   "wrong": "pronounciation",
+   "fix": "pronunciation",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is pronunciation."
+  },
+  {
+   "wrong": "refered",
+   "fix": "referred",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is referred."
+  },
+  {
+   "wrong": "religous",
+   "fix": "religious",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is religious."
+  },
+  {
+   "wrong": "repitition",
+   "fix": "repetition",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is repetition."
+  },
+  {
+   "wrong": "secratary",
+   "fix": "secretary",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is secretary."
+  },
+  {
+   "wrong": "sieze",
+   "fix": "seize",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is seize."
+  },
+  {
+   "wrong": "sincerly",
+   "fix": "sincerely",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is sincerely."
+  },
+  {
+   "wrong": "succes",
+   "fix": "success",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is success."
+  },
+  {
+   "wrong": "supercede",
+   "fix": "supersede",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is supersede."
+  },
+  {
+   "wrong": "suprise",
+   "fix": "surprise",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is surprise."
+  },
+  {
+   "wrong": "tatoo",
+   "fix": "tattoo",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is tattoo."
+  },
+  {
+   "wrong": "therefor",
+   "fix": "therefore",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is therefore."
+  },
+  {
+   "wrong": "threshhold",
+   "fix": "threshold",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is threshold."
+  },
+  {
+   "wrong": "tounge",
+   "fix": "tongue",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is tongue."
+  },
+  {
+   "wrong": "vegtable",
+   "fix": "vegetable",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is vegetable."
+  },
+  {
+   "wrong": "vigourous",
+   "fix": "vigorous",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is vigorous."
+  },
+  {
+   "wrong": "writter",
+   "fix": "writer",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is writer."
+  },
+  {
+   "wrong": "accomodation",
+   "fix": "accommodation",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is accommodation."
+  },
+  {
+   "wrong": "adressed",
+   "fix": "addressed",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is addressed."
+  },
+  {
+   "wrong": "apparantly",
+   "fix": "apparently",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is apparently."
+  },
+  {
+   "wrong": "embarassed",
+   "fix": "embarrassed",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is embarrassed."
+  },
+  {
+   "wrong": "ocassion",
+   "fix": "occasion",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is occasion."
+  },
+  {
+   "wrong": "wether",
+   "fix": "whether",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is whether."
+  },
+  {
+   "wrong": "irregardless",
+   "fix": "regardless",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is regardless."
+  },
+  {
+   "wrong": "alot",
+   "fix": "a lot",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is a lot."
+  },
+  {
+   "wrong": "aswell",
+   "fix": "as well",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is as well."
+  },
+  {
+   "wrong": "inspite",
+   "fix": "in spite",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is in spite."
+  },
+  {
+   "wrong": "incase",
+   "fix": "in case",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is in case."
+  },
+  {
+   "wrong": "everytime",
+   "fix": "every time",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is every time."
+  },
+  {
+   "wrong": "eachother",
+   "fix": "each other",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is each other."
+  },
+  {
+   "wrong": "noone",
+   "fix": "no one",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is no one."
+  },
+  {
+   "wrong": "atleast",
+   "fix": "at least",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is at least."
+  },
+  {
+   "wrong": "infact",
+   "fix": "in fact",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is in fact."
+  },
+  {
+   "wrong": "ofcourse",
+   "fix": "of course",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is of course."
+  },
+  {
+   "wrong": "aslong",
+   "fix": "as long",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is as long."
+  },
+  {
+   "wrong": "assoon",
+   "fix": "as soon",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is as soon."
+  },
+  {
+   "wrong": "eventhough",
+   "fix": "even though",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is even though."
+  },
+  {
+   "wrong": "inorder",
+   "fix": "in order",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is in order."
+  },
+  {
+   "wrong": "ontop",
+   "fix": "on top",
+   "category": "spelling",
+   "severity": 3,
+   "message": "Spelling: the correct form is on top."
+  },
+  {
+   "wrong": "goed",
+   "fix": "went",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is went, not goed."
+  },
+  {
+   "wrong": "buyed",
+   "fix": "bought",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is bought, not buyed."
+  },
+  {
+   "wrong": "bringed",
+   "fix": "brought",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is brought, not bringed."
+  },
+  {
+   "wrong": "teached",
+   "fix": "taught",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is taught, not teached."
+  },
+  {
+   "wrong": "catched",
+   "fix": "caught",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is caught, not catched."
+  },
+  {
+   "wrong": "thinked",
+   "fix": "thought",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is thought, not thinked."
+  },
+  {
+   "wrong": "speaked",
+   "fix": "spoke",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is spoke, not speaked."
+  },
+  {
+   "wrong": "breaked",
+   "fix": "broke",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is broke, not breaked."
+  },
+  {
+   "wrong": "choosed",
+   "fix": "chose",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is chose, not choosed."
+  },
+  {
+   "wrong": "drived",
+   "fix": "drove",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is drove, not drived."
+  },
+  {
+   "wrong": "eated",
+   "fix": "ate",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is ate, not eated."
+  },
+  {
+   "wrong": "runned",
+   "fix": "ran",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is ran, not runned."
+  },
+  {
+   "wrong": "sitted",
+   "fix": "sat",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is sat, not sitted."
+  },
+  {
+   "wrong": "standed",
+   "fix": "stood",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is stood, not standed."
+  },
+  {
+   "wrong": "writed",
+   "fix": "wrote",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is wrote, not writed."
+  },
+  {
+   "wrong": "gived",
+   "fix": "gave",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is gave, not gived."
+  },
+  {
+   "wrong": "taked",
+   "fix": "took",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is took, not taked."
+  },
+  {
+   "wrong": "comed",
+   "fix": "came",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is came, not comed."
+  },
+  {
+   "wrong": "becomed",
+   "fix": "became",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is became, not becomed."
+  },
+  {
+   "wrong": "beginned",
+   "fix": "began",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is began, not beginned."
+  },
+  {
+   "wrong": "drinked",
+   "fix": "drank",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is drank, not drinked."
+  },
+  {
+   "wrong": "swimed",
+   "fix": "swam",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is swam, not swimed."
+  },
+  {
+   "wrong": "growed",
+   "fix": "grew",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is grew, not growed."
+  },
+  {
+   "wrong": "throwed",
+   "fix": "threw",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is threw, not throwed."
+  },
+  {
+   "wrong": "weared",
+   "fix": "wore",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is wore, not weared."
+  },
+  {
+   "wrong": "winned",
+   "fix": "won",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is won, not winned."
+  },
+  {
+   "wrong": "losed",
+   "fix": "lost",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is lost, not losed."
+  },
+  {
+   "wrong": "sended",
+   "fix": "sent",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is sent, not sended."
+  },
+  {
+   "wrong": "builded",
+   "fix": "built",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is built, not builded."
+  },
+  {
+   "wrong": "spended",
+   "fix": "spent",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is spent, not spended."
+  },
+  {
+   "wrong": "meeted",
+   "fix": "met",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is met, not meeted."
+  },
+  {
+   "wrong": "feeled",
+   "fix": "felt",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is felt, not feeled."
+  },
+  {
+   "wrong": "keeped",
+   "fix": "kept",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is kept, not keeped."
+  },
+  {
+   "wrong": "holded",
+   "fix": "held",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is held, not holded."
+  },
+  {
+   "wrong": "telled",
+   "fix": "told",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is told, not telled."
+  },
+  {
+   "wrong": "finded",
+   "fix": "found",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is found, not finded."
+  },
+  {
+   "wrong": "sleeped",
+   "fix": "slept",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is slept, not sleeped."
+  },
+  {
+   "wrong": "sweeped",
+   "fix": "swept",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is swept, not sweeped."
+  },
+  {
+   "wrong": "weeped",
+   "fix": "wept",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is wept, not weeped."
+  },
+  {
+   "wrong": "creeped",
+   "fix": "crept",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is crept, not creeped."
+  },
+  {
+   "wrong": "readed",
+   "fix": "read",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular verb: the past form is read, not readed."
+  },
+  {
+   "wrong": "childs",
+   "fix": "children",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is children."
+  },
+  {
+   "wrong": "mens",
+   "fix": "men",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is men."
+  },
+  {
+   "wrong": "womens",
+   "fix": "women",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is women."
+  },
+  {
+   "wrong": "sheeps",
+   "fix": "sheep",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is sheep."
+  },
+  {
+   "wrong": "deers",
+   "fix": "deer",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is deer."
+  },
+  {
+   "wrong": "tooths",
+   "fix": "teeth",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is teeth."
+  },
+  {
+   "wrong": "foots",
+   "fix": "feet",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is feet."
+  },
+  {
+   "wrong": "gooses",
+   "fix": "geese",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is geese."
+  },
+  {
+   "wrong": "oxes",
+   "fix": "oxen",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is oxen."
+  },
+  {
+   "wrong": "criterias",
+   "fix": "criteria",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is criteria."
+  },
+  {
+   "wrong": "phenomenas",
+   "fix": "phenomena",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is phenomena."
+  },
+  {
+   "wrong": "datas",
+   "fix": "data",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is data."
+  },
+  {
+   "wrong": "informations",
+   "fix": "information",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is information."
+  },
+  {
+   "wrong": "advices",
+   "fix": "advice",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is advice."
+  },
+  {
+   "wrong": "furnitures",
+   "fix": "furniture",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is furniture."
+  },
+  {
+   "wrong": "equipments",
+   "fix": "equipment",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is equipment."
+  },
+  {
+   "wrong": "softwares",
+   "fix": "software",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is software."
+  },
+  {
+   "wrong": "hardwares",
+   "fix": "hardware",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is hardware."
+  },
+  {
+   "wrong": "homeworks",
+   "fix": "homework",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is homework."
+  },
+  {
+   "wrong": "luggages",
+   "fix": "luggage",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is luggage."
+  },
+  {
+   "wrong": "baggages",
+   "fix": "baggage",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is baggage."
+  },
+  {
+   "wrong": "machineries",
+   "fix": "machinery",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is machinery."
+  },
+  {
+   "wrong": "sceneries",
+   "fix": "scenery",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is scenery."
+  },
+  {
+   "wrong": "poetries",
+   "fix": "poetry",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Irregular plural: the correct form is poetry."
+  },
+  {
+   "wrong": "don't",
+   "fix": "do not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "doesn't",
+   "fix": "does not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "didn't",
+   "fix": "did not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "can't",
+   "fix": "cannot",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "won't",
+   "fix": "will not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "isn't",
+   "fix": "is not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "aren't",
+   "fix": "are not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "wasn't",
+   "fix": "was not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "weren't",
+   "fix": "were not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "haven't",
+   "fix": "have not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "hasn't",
+   "fix": "has not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "hadn't",
+   "fix": "had not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "shouldn't",
+   "fix": "should not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "wouldn't",
+   "fix": "would not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "couldn't",
+   "fix": "could not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "mustn't",
+   "fix": "must not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "ain't",
+   "fix": "is not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "it's",
+   "fix": "it is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write it is, or it has where the sense requires it."
+  },
+  {
+   "wrong": "that's",
+   "fix": "that is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "there's",
+   "fix": "there is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "what's",
+   "fix": "what is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "here's",
+   "fix": "here is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "let's",
+   "fix": "let us",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "i'm",
+   "fix": "I am",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "we've",
+   "fix": "we have",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "they've",
+   "fix": "they have",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "i've",
+   "fix": "I have",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "you've",
+   "fix": "you have",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "they're",
+   "fix": "they are",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "you're",
+   "fix": "you are",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "we're",
+   "fix": "we are",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "we'll",
+   "fix": "we will",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "they'll",
+   "fix": "they will",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "it'll",
+   "fix": "it will",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "i'll",
+   "fix": "I will",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "you'll",
+   "fix": "you will",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "he's",
+   "fix": "he is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "she's",
+   "fix": "she is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "who's",
+   "fix": "who is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "doesnt",
+   "fix": "does not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "dont",
+   "fix": "do not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "cant",
+   "fix": "cannot",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "wont",
+   "fix": "will not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "isnt",
+   "fix": "is not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "didnt",
+   "fix": "did not",
+   "category": "academic",
+   "severity": 2,
+   "message": "Contractions do not belong in formal academic writing. Write the full form."
+  },
+  {
+   "wrong": "a lot of",
+   "fix": "much / many",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal and too vague. Use much with uncountable nouns and many with countable nouns, or give the actual figure.",
+   "apply": false
+  },
+  {
+   "wrong": "lots of",
+   "fix": "much / many",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal. Use much or many, or give the actual figure.",
+   "apply": false
+  },
+  {
+   "wrong": "a lot",
+   "fix": "a great deal",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Say how much, or use considerably.",
+   "apply": false
+  },
+  {
+   "wrong": "tons of",
+   "fix": "a great deal of",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use a great deal of.",
+   "apply": false
+  },
+  {
+   "wrong": "loads of",
+   "fix": "a great deal of",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use a great deal of.",
+   "apply": false
+  },
+  {
+   "wrong": "heaps of",
+   "fix": "a great deal of",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use a great deal of.",
+   "apply": false
+  },
+  {
+   "wrong": "a bit",
+   "fix": "slightly",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use slightly.",
+   "apply": false
+  },
+  {
+   "wrong": "a little bit",
+   "fix": "slightly",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use slightly.",
+   "apply": false
+  },
+  {
+   "wrong": "kind of",
+   "fix": "somewhat",
+   "category": "academic",
+   "severity": 2,
+   "message": "Vague. Name the category precisely, or use somewhat if you mean degree.",
+   "apply": false
+  },
+  {
+   "wrong": "sort of",
+   "fix": "somewhat",
+   "category": "academic",
+   "severity": 2,
+   "message": "Vague. Name the category precisely, or use somewhat if you mean degree.",
+   "apply": false
+  },
+  {
+   "wrong": "kids",
+   "fix": "children",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use children."
+  },
+  {
+   "wrong": "kid",
+   "fix": "child",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use child."
+  },
+  {
+   "wrong": "stuff",
+   "fix": "material / items",
+   "category": "academic",
+   "severity": 2,
+   "message": "Stuff is not a noun an examiner respects. Name the material or the items.",
+   "apply": false
+  },
+  {
+   "wrong": "thing",
+   "fix": "aspect / item",
+   "category": "academic",
+   "severity": 1,
+   "message": "Thing is a placeholder, not a noun. Name the aspect, factor or item you mean.",
+   "apply": false
+  },
+  {
+   "wrong": "things",
+   "fix": "aspects / items",
+   "category": "academic",
+   "severity": 1,
+   "message": "Things is a placeholder, not a noun. Name the aspects, factors or items you mean.",
+   "apply": false
+  },
+  {
+   "wrong": "big",
+   "fix": "significant / substantial",
+   "category": "academic",
+   "severity": 1,
+   "message": "Big is vague. Significant, substantial or considerable says what you actually mean.",
+   "apply": false
+  },
+  {
+   "wrong": "huge",
+   "fix": "substantial",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use substantial.",
+   "apply": false
+  },
+  {
+   "wrong": "get",
+   "fix": "obtain / receive / become",
+   "category": "academic",
+   "severity": 1,
+   "message": "Get is the hardest working vague verb in English. Obtain, receive, become or acquire says which job you mean.",
+   "apply": false
+  },
+  {
+   "wrong": "got",
+   "fix": "obtained / received",
+   "category": "academic",
+   "severity": 1,
+   "message": "Got is vague. Obtained, received or became says which job you mean.",
+   "apply": false
+  },
+  {
+   "wrong": "get rid of",
+   "fix": "eliminate",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use eliminate."
+  },
+  {
+   "wrong": "find out",
+   "fix": "discover",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use discover."
+  },
+  {
+   "wrong": "look into",
+   "fix": "investigate",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use investigate."
+  },
+  {
+   "wrong": "deal with",
+   "fix": "address",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use address."
+  },
+  {
+   "wrong": "come up with",
+   "fix": "devise",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use devise."
+  },
+  {
+   "wrong": "talk about",
+   "fix": "discuss",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use discuss."
+  },
+  {
+   "wrong": "go over",
+   "fix": "review",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use review."
+  },
+  {
+   "wrong": "put up with",
+   "fix": "tolerate",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use tolerate."
+  },
+  {
+   "wrong": "bring about",
+   "fix": "cause",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use cause."
+  },
+  {
+   "wrong": "set up",
+   "fix": "establish",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use establish."
+  },
+  {
+   "wrong": "come across",
+   "fix": "encounter",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use encounter."
+  },
+  {
+   "wrong": "get over",
+   "fix": "overcome",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use overcome."
+  },
+  {
+   "wrong": "give up",
+   "fix": "abandon",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use abandon."
+  },
+  {
+   "wrong": "carry on",
+   "fix": "continue",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use continue."
+  },
+  {
+   "wrong": "show up",
+   "fix": "appear",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use appear."
+  },
+  {
+   "wrong": "come back",
+   "fix": "return",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use return."
+  },
+  {
+   "wrong": "put off",
+   "fix": "postpone",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use postpone."
+  },
+  {
+   "wrong": "call off",
+   "fix": "cancel",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use cancel."
+  },
+  {
+   "wrong": "look after",
+   "fix": "care for",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use care for."
+  },
+  {
+   "wrong": "figure out",
+   "fix": "determine",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use determine."
+  },
+  {
+   "wrong": "sort out",
+   "fix": "resolve",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use resolve."
+  },
+  {
+   "wrong": "clear up",
+   "fix": "clarify",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use clarify."
+  },
+  {
+   "wrong": "sum up",
+   "fix": "summarise",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use summarise."
+  },
+  {
+   "wrong": "wrap up",
+   "fix": "conclude",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use conclude."
+  },
+  {
+   "wrong": "start off",
+   "fix": "begin",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use begin."
+  },
+  {
+   "wrong": "finish off",
+   "fix": "complete",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use complete."
+  },
+  {
+   "wrong": "help out",
+   "fix": "assist",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use assist."
+  },
+  {
+   "wrong": "try out",
+   "fix": "test",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use test."
+  },
+  {
+   "wrong": "point out",
+   "fix": "indicate",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use indicate."
+  },
+  {
+   "wrong": "think about",
+   "fix": "consider",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use consider."
+  },
+  {
+   "wrong": "look for",
+   "fix": "seek",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use seek."
+  },
+  {
+   "wrong": "go on",
+   "fix": "continue",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use continue."
+  },
+  {
+   "wrong": "go back",
+   "fix": "return",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use return."
+  },
+  {
+   "wrong": "check out",
+   "fix": "examine",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use examine."
+  },
+  {
+   "wrong": "maybe",
+   "fix": "perhaps",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use perhaps."
+  },
+  {
+   "wrong": "actually",
+   "fix": "in fact",
+   "category": "academic",
+   "severity": 1,
+   "message": "Actually usually adds nothing but surprise. Cut it, or use in fact if a contrast is meant.",
+   "apply": false
+  },
+  {
+   "wrong": "basically",
+   "fix": "essentially",
+   "category": "academic",
+   "severity": 1,
+   "message": "Basically is throat clearing. Cut it, or use essentially if you mean in essence.",
+   "apply": false
+  },
+  {
+   "wrong": "good",
+   "fix": "effective / beneficial",
+   "category": "academic",
+   "severity": 1,
+   "message": "Good is a judgement without evidence. Effective, beneficial or sound says why.",
+   "apply": false
+  },
+  {
+   "wrong": "bad",
+   "fix": "poor / harmful",
+   "category": "academic",
+   "severity": 1,
+   "message": "Bad is a judgement without evidence. Poor, harmful or weak says why.",
+   "apply": false
+  },
+  {
+   "wrong": "nice",
+   "fix": "pleasant",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use pleasant.",
+   "apply": false
+  },
+  {
+   "wrong": "great",
+   "fix": "significant",
+   "category": "academic",
+   "severity": 1,
+   "message": "Great is applause, not analysis. Significant or considerable measures the size.",
+   "apply": false
+  },
+  {
+   "wrong": "interesting",
+   "fix": "noteworthy",
+   "category": "academic",
+   "severity": 1,
+   "message": "Interesting tells the reader nothing. Say what makes it worth attention.",
+   "apply": false
+  },
+  {
+   "wrong": "famous",
+   "fix": "renowned",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use renowned.",
+   "apply": false
+  },
+  {
+   "wrong": "nowadays",
+   "fix": "currently",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use currently."
+  },
+  {
+   "wrong": "guys",
+   "fix": "people",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use people."
+  },
+  {
+   "wrong": "folks",
+   "fix": "people",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use people."
+  },
+  {
+   "wrong": "wanna",
+   "fix": "want to",
+   "category": "academic",
+   "severity": 3,
+   "message": "Too informal for academic writing. Use want to."
+  },
+  {
+   "wrong": "gonna",
+   "fix": "going to",
+   "category": "academic",
+   "severity": 3,
+   "message": "Too informal for academic writing. Use going to."
+  },
+  {
+   "wrong": "gotta",
+   "fix": "have to",
+   "category": "academic",
+   "severity": 3,
+   "message": "Too informal for academic writing. Use have to."
+  },
+  {
+   "wrong": "kinda",
+   "fix": "somewhat",
+   "category": "academic",
+   "severity": 3,
+   "message": "Too informal for academic writing. Use somewhat."
+  },
+  {
+   "wrong": "sorta",
+   "fix": "somewhat",
+   "category": "academic",
+   "severity": 3,
+   "message": "Too informal for academic writing. Use somewhat."
+  },
+  {
+   "wrong": "yeah",
+   "fix": "yes",
+   "category": "academic",
+   "severity": 3,
+   "message": "Too informal for academic writing. Use yes."
+  },
+  {
+   "wrong": "yep",
+   "fix": "yes",
+   "category": "academic",
+   "severity": 3,
+   "message": "Too informal for academic writing. Use yes."
+  },
+  {
+   "wrong": "nope",
+   "fix": "no",
+   "category": "academic",
+   "severity": 3,
+   "message": "Too informal for academic writing. Use no."
+  },
+  {
+   "wrong": "okay",
+   "fix": "acceptable",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use acceptable.",
+   "apply": false
+  },
+  {
+   "wrong": "ok",
+   "fix": "acceptable",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use acceptable.",
+   "apply": false
+  },
+  {
+   "wrong": "etc",
+   "fix": "and so on",
+   "category": "academic",
+   "severity": 1,
+   "message": "Etc. suggests the list ran away from you. Finish the list or name the category.",
+   "apply": false
+  },
+  {
+   "wrong": "and so on",
+   "fix": "and similar items",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use and similar items.",
+   "apply": false
+  },
+  {
+   "wrong": "and so forth",
+   "fix": "and similar items",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use and similar items.",
+   "apply": false
+  },
+  {
+   "wrong": "something like that",
+   "fix": "something similar",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use something similar.",
+   "apply": false
+  },
+  {
+   "wrong": "or something",
+   "fix": "or similar",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use or similar.",
+   "apply": false
+  },
+  {
+   "wrong": "you know",
+   "fix": "as is known",
+   "category": "academic",
+   "severity": 2,
+   "message": "You know is conversation, not scholarship. Cut it.",
+   "apply": false
+  },
+  {
+   "wrong": "i mean",
+   "fix": "that is",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use that is.",
+   "apply": false
+  },
+  {
+   "wrong": "in my opinion",
+   "fix": "in this view",
+   "category": "academic",
+   "severity": 2,
+   "message": "Opinion needs evidence, not a label. State the claim and support it.",
+   "apply": false
+  },
+  {
+   "wrong": "personally",
+   "fix": "in this view",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use in this view.",
+   "apply": false
+  },
+  {
+   "wrong": "obviously",
+   "fix": "evidently",
+   "category": "academic",
+   "severity": 1,
+   "message": "Obviously insults the reader who had not noticed. Show the evidence instead.",
+   "apply": false
+  },
+  {
+   "wrong": "clearly",
+   "fix": "evidently",
+   "category": "academic",
+   "severity": 1,
+   "message": "Clearly is a claim, not a proof. Show the evidence instead.",
+   "apply": false
+  },
+  {
+   "wrong": "of course",
+   "fix": "naturally",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use naturally.",
+   "apply": false
+  },
+  {
+   "wrong": "utilize",
+   "fix": "use",
+   "category": "academic",
+   "severity": 1,
+   "message": "Utilise is use wearing a longer coat. Use use."
+  },
+  {
+   "wrong": "utilise",
+   "fix": "use",
+   "category": "academic",
+   "severity": 1,
+   "message": "Utilise is use wearing a longer coat. Use use."
+  },
+  {
+   "wrong": "utilization",
+   "fix": "use",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use use."
+  },
+  {
+   "wrong": "utilisation",
+   "fix": "use",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use use."
+  },
+  {
+   "wrong": "commence",
+   "fix": "begin",
+   "category": "academic",
+   "severity": 1,
+   "message": "Begin is the plainer, stronger word."
+  },
+  {
+   "wrong": "terminate",
+   "fix": "end",
+   "category": "academic",
+   "severity": 1,
+   "message": "End is the plainer, stronger word."
+  },
+  {
+   "wrong": "purchase",
+   "fix": "buy",
+   "category": "academic",
+   "severity": 1,
+   "message": "Buy is the plainer, stronger word."
+  },
+  {
+   "wrong": "assist",
+   "fix": "help",
+   "category": "academic",
+   "severity": 1,
+   "message": "Help is the plainer, stronger word."
+  },
+  {
+   "wrong": "individuals",
+   "fix": "people",
+   "category": "academic",
+   "severity": 1,
+   "message": "Individuals is people in a suit. Use people unless the distinction matters."
+  },
+  {
+   "wrong": "in today's society",
+   "fix": "in contemporary society",
+   "category": "academic",
+   "severity": 2,
+   "message": "A stock opening. Name the society, the period or the problem instead."
+  },
+  {
+   "wrong": "in today's world",
+   "fix": "in the contemporary world",
+   "category": "academic",
+   "severity": 2,
+   "message": "A stock opening. Name the place, the period or the problem instead."
+  },
+  {
+   "wrong": "in modern society",
+   "fix": "in contemporary society",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use in contemporary society."
+  },
+  {
+   "wrong": "since the beginning of time",
+   "fix": "throughout recorded history",
+   "category": "academic",
+   "severity": 2,
+   "message": "Hyperbole. History has a start date; use it."
+  },
+  {
+   "wrong": "throughout history",
+   "fix": "in recorded history",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use in recorded history."
+  },
+  {
+   "wrong": "all over the world",
+   "fix": "worldwide",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use worldwide."
+  },
+  {
+   "wrong": "in the whole world",
+   "fix": "worldwide",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use worldwide."
+  },
+  {
+   "wrong": "first of all",
+   "fix": "first",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use first."
+  },
+  {
+   "wrong": "last but not least",
+   "fix": "finally",
+   "category": "academic",
+   "severity": 2,
+   "message": "A cliche. Finally does the same job without the wink."
+  },
+  {
+   "wrong": "at the end of the day",
+   "fix": "ultimately",
+   "category": "academic",
+   "severity": 2,
+   "message": "A cliche from the commentary box. Ultimately does the job."
+  },
+  {
+   "wrong": "in a nutshell",
+   "fix": "in brief",
+   "category": "academic",
+   "severity": 2,
+   "message": "Too informal for academic writing. Use in brief."
+  },
+  {
+   "wrong": "to sum up",
+   "fix": "in summary",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use in summary."
+  },
+  {
+   "wrong": "all in all",
+   "fix": "overall",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use overall."
+  },
+  {
+   "wrong": "by and large",
+   "fix": "generally",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use generally."
+  },
+  {
+   "wrong": "as a matter of fact",
+   "fix": "in fact",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use in fact."
+  },
+  {
+   "wrong": "alright",
+   "fix": "all right",
+   "category": "academic",
+   "severity": 1,
+   "message": "Too informal for academic writing. Use all right."
+  }
+ ],
+ "patternRules": [
+  {
+   "id": "sv-he-dont",
+   "pattern": "\\b(he|she|it) (don't|do not)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Third person singular takes does not, not do not.",
+   "fixTemplate": "$1 does not",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-they-doesnt",
+   "pattern": "\\b(they|we|you) (doesn't|does not)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Plural subjects take do not, not does not.",
+   "fixTemplate": "$1 do not",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-they-was",
+   "pattern": "\\b(they|we|you) was\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Plural subjects take were, not was.",
+   "fixTemplate": "$1 were",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-i-is",
+   "pattern": "\\bI (is|are)\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The verb with I is am.",
+   "fixTemplate": "I am",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-i-does",
+   "pattern": "\\bI does\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The verb with I is do.",
+   "fixTemplate": "I do",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-i-has",
+   "pattern": "\\bI has\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The verb with I is have.",
+   "fixTemplate": "I have",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-there-is-plural",
+   "pattern": "\\bthere is (many|several|few|two|three|four|five|six|seven|eight|nine|ten|numerous|various)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "There is introduces one thing. A plural needs there are.",
+   "fixTemplate": "there are $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-there-are-singular",
+   "pattern": "\\bthere are (a|an|one)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "There are introduces plural things. One thing needs there is.",
+   "fixTemplate": "there is $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-each-are",
+   "pattern": "\\b(each|every|everyone|everybody|someone|somebody|anyone|anybody|nobody|no one)( of (the|these|those|my|your|his|her|their|our) \\w+)? (are|were)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Each, every and the -one/-body words are singular. Use is or was.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-each-have",
+   "pattern": "\\b(each|every|everyone|everybody|someone|somebody|anyone|anybody|nobody|no one)( of (the|these|those|my|your|his|her|their|our) \\w+)? have\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Each, every and the -one/-body words are singular, even with of the students after them. Use has.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-one-of-are",
+   "pattern": "\\bone of (the|these|those) \\w+ (are|were|have)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The subject is one, not the plural noun after of. Use the singular verb.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-number-of-are",
+   "pattern": "\\bthe number of \\w+ (are|were)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The number is singular. Use is or was.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-a-number-of-is",
+   "pattern": "\\ba number of \\w+ (is|was)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "A number of means several, so the verb is plural. Use are or were.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-neither-of-are",
+   "pattern": "\\b(neither|either) of (them|these|those) (are|were)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Neither and either are singular in formal writing. Use is or was.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-criteria-is",
+   "pattern": "\\b(criteria|phenomena|strata) (is|was)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Criteria, phenomena and strata are plural. The singulars are criterion, phenomenon and stratum.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-criterion-are",
+   "pattern": "\\b(criterion|phenomenon|stratum) (are|were)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Criterion, phenomenon and stratum are singular. Use is or was.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-news-are",
+   "pattern": "\\b(news|mathematics|physics|linguistics|economics) (are|were)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "News and subject names ending in -ics are singular here. Use is or was.",
+   "fixTemplate": "$1 is",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-plural-is",
+   "pattern": "\\b(students|books|teachers|people|children|men|women|essays|papers|articles|studies|ideas|words|sentences|paragraphs|chapters|pages|lines|questions|answers|reasons|ways|things|times|results|authors|poets|writers|readers|researchers|scholars|critics|items|errors|mistakes|examples|factors|points|views|claims|theories|methods|approaches) (is|was|has|does)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "A plural subject needs a plural verb: are, were, have or do.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-both-is",
+   "pattern": "\\bboth (is|was)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Both is plural. Use are or were.",
+   "fixTemplate": "both are",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "sv-none-of-are",
+   "pattern": "\\bnone of (them|these|those) (are|were)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 1,
+   "message": "In formal academic style none is treated as singular: none of them is. Many style guides now allow the plural.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "double-comparative",
+   "pattern": "\\bmore (better|worse|easier|harder|faster|bigger|smaller|higher|lower|greater|stronger|weaker|longer|shorter|older|younger|richer|poorer|happier|simpler|clearer)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Double comparative. The -er ending already does the work; delete more.",
+   "fixTemplate": "$1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "double-superlative",
+   "pattern": "\\bmost (best|worst|easiest|hardest|fastest|biggest|smallest|highest|lowest|greatest|strongest|weakest|longest|shortest|oldest|youngest|richest|poorest|happiest|simplest|clearest)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Double superlative. The -est ending already does the work; delete most.",
+   "fixTemplate": "$1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "ungradable-comparative",
+   "pattern": "\\b(more|most|very) (unique|perfect|complete|ideal|absolute|entire|total|final|dead|pregnant|impossible|infinite|eternal|universal)\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "This adjective is absolute; it does not take degrees. Something is unique or it is not.",
+   "fixTemplate": "$2"
+  },
+  {
+   "id": "did-past",
+   "pattern": "\\bdid (not )?(went|came|saw|took|gave|wrote|spoke|broke|chose|drove|ate|ran|sat|stood|brought|bought|thought|taught|caught|found|left|felt|kept|held|told|became|began|drank|sang|swam|grew|knew|threw|wore|won|lost|paid|sent|built|spent|met|led|did)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Did already carries the past tense. The main verb returns to its base form: did not go, not did not went.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "will-past",
+   "pattern": "\\bwill (went|came|saw|took|gave|wrote|spoke|broke|chose|drove|ate|ran|sat|stood|brought|bought|thought|taught|caught|found|left|felt|kept|held|told|became|began|drank|sang|swam|grew|knew|threw|wore|won|lost|paid|sent|built|spent|met|led|did)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Will is followed by the base form of the verb, never the past form.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "modal-to",
+   "pattern": "\\b(can|could|should|would|must|may|might|shall) to \\w+\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Modal verbs take the bare infinitive: can go, not can to go. Ought is the exception.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "modal-inflected",
+   "pattern": "\\b(can|could|should|would|must|may|might|will|shall) (goes|comes|has|does|is|are|was|were|went|came|saw|took|gave|wrote|ate|ran|spoke)\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Modal verbs take the base form: can go, will come. The main verb does not change its shape.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "have-past-form",
+   "pattern": "\\b(have|has|had) (went|came|saw|did|ate|wrote|spoke|broke|chose|drove|ran|gave|took|began|drank|sang|swam|grew|threw|wore|forgot)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Have needs the past participle: have gone, has written, had taken. The simple past will not do.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "have-adv-past-form",
+   "pattern": "\\b(have|has|had) (already|just|recently|never|ever|always|often) (went|came|saw|did|ate|wrote|spoke|broke|chose|drove|ran|gave|took|began|drank|sang|swam|grew|threw|wore|forgot)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Have needs the past participle: have already gone, not have already went.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "be-past-form",
+   "pattern": "\\b(is|are|was|were) (went|came|ran|ate|saw|took|gave|wrote|spoke|broke|chose|drove|began|drank|sang|swam|grew|threw|wore)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Be plus a simple past form is not a tense. Use the participle or drop the auxiliary.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "aux-third-person",
+   "pattern": "\\b(did|does) (I|you|he|she|it|we|they) (went|came|saw|goes|comes|has|does|is|are|was|were|took|gave|wrote|spoke|ate|ran)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "After did or does, the main verb returns to its base form.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "should-of",
+   "pattern": "\\b(should|could|would|must|might) of\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The word is have, worn down in speech to a sound like of. Write should have.",
+   "fixTemplate": "$1 have",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "yesterday-present",
+   "pattern": "\\byesterday (I|he|she|we|they|you) (go|come|see|take|give|write|speak|eat|run|sit|stand|bring|buy|think|teach|catch|find|leave|feel|keep|hold|tell|become|begin|grow|know|throw|wear|win|lose|pay|send|build|spend|meet|is|are|has|have|goes|comes|sees|takes|gives|writes|speaks|eats|runs)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Yesterday demands the past tense.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "last-time-present",
+   "pattern": "\\blast (night|week|month|year) (I|he|she|we|they|you) (go|come|see|take|give|write|speak|eat|run|sit|stand|bring|buy|think|teach|catch|find|leave|feel|keep|hold|tell|become|begin|grow|know|throw|wear|win|lose|pay|send|build|spend|meet|is|are|has|have|goes|comes|sees|takes|gives|writes|speaks|eats|runs)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Last night, last week and their kin demand the past tense.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "used-to-third",
+   "pattern": "\\bused to (goes|comes|sees|takes|gives|writes|speaks|eats|runs|sits|stands|brings|buys|thinks|teaches|catches|finds|leaves|feels|keeps|holds|tells|begins|grows|knows|throws|wears|wins|loses|pays|sends|builds|spends|meets|is|are|has|does)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Used to takes the base form: used to go, not used to goes.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "subjunctive-if-i-was-you",
+   "pattern": "\\bif I was you\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Hypothetical conditions take were: if I were you.",
+   "fixTemplate": "if I were you",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "subjunctive-wish-was",
+   "pattern": "\\bwish (I|he|she|it) was\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 1,
+   "message": "Formal style prefers were after wish for unreal situations: I wish it were.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "a-before-vowel",
+   "pattern": "\\ba (?!(?:uni|use|usu|eu|one|once|ufo)\\w*)([aeiou]\\w+)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Use an before a vowel sound: an essay, an idea. A university and a European keep a, because the sound is a consonant.",
+   "fixTemplate": "an $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/articles-in-english-an-and-when-to-use.html"
+  },
+  {
+   "id": "a-hour",
+   "pattern": "\\ba (hour|honest|honour|honor|heir|herb)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The h is silent, so the article is an: an hour, an honest answer.",
+   "fixTemplate": "an $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/articles-in-english-an-and-when-to-use.html"
+  },
+  {
+   "id": "an-before-consonant",
+   "pattern": "\\ban ([bcdfgjklmnpqrstvwz][a-z]+)\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Use a before a consonant sound: a book, a university, a European.",
+   "fixTemplate": "a $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/articles-in-english-an-and-when-to-use.html"
+  },
+  {
+   "id": "an-before-consonant-cap",
+   "pattern": "\\bAn ([bcdfgjklmnpqrstvwz][a-z]+)\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Use a before a consonant sound: a book, a university, a European.",
+   "fixTemplate": "A $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/articles-in-english-an-and-when-to-use.html"
+  },
+  {
+   "id": "missing-article-profession",
+   "pattern": "\\b(is|was|becomes|became|remains|remained) (teacher|student|doctor|writer|poet|lecturer|professor|engineer|lawyer|nurse|farmer|artist|musician|singer|actor|author|scholar|researcher|scientist|politician|manager|leader|member|victim|example|result|problem|question|fact|matter|novelist|critic|philosopher|historian|linguist)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Singular countable nouns need an article: she is a teacher, this is a problem.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/articles-in-english-an-and-when-to-use.html"
+  },
+  {
+   "id": "discuss-about",
+   "pattern": "\\b(discuss|discusses|discussed|discussing) about\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Discuss already means talk about. The about is unemployed; dismiss it.",
+   "fixTemplate": "$1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "emphasise-on",
+   "pattern": "\\b(emphasise|emphasize|emphasised|emphasized|emphasising|emphasizing) (on|upon)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Emphasise takes a direct object. No on, no upon.",
+   "fixTemplate": "$1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "stress-on-verb",
+   "pattern": "\\b(stress|stresses|stressed) (on|upon) (the|a|an|this|that|its|his|her|their)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Stress as a verb takes a direct object: stress the point, not stress on the point.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "despite-of",
+   "pattern": "\\bdespite of\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Despite stands alone; in spite needs the of. Despite the rain, in spite of the rain.",
+   "fixTemplate": "despite",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "comprise-of",
+   "pattern": "\\b(comprise|comprises|comprised|comprising) of\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Comprise means consist of, so the of is redundant. The whole comprises the parts.",
+   "fixTemplate": "$1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "consist-from",
+   "pattern": "\\b(consist|consists|consisted|consisting) (from|with)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Things consist of their parts.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "depend-of",
+   "pattern": "\\b(depend|depends|depended|depending) (of|from)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Outcomes depend on conditions.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "rely-of",
+   "pattern": "\\b(rely|relies|relied|relying) (of|from)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "One relies on evidence, not of it.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "married-with",
+   "pattern": "\\bmarried with\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "One is married to a person.",
+   "fixTemplate": "married to",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "good-in-subject",
+   "pattern": "\\b(good|bad) in (english|maths|math|science|grammar|writing|reading|speaking|listening|sport|sports|football|cricket|history|geography|physics|chemistry|biology|literature)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Good at, bad at. In is for places and conditions.",
+   "fixTemplate": "$1 at $2",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "afraid-from",
+   "pattern": "\\b(afraid|scared) (from|with)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Afraid of, scared of.",
+   "fixTemplate": "$1 of",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "interested-on",
+   "pattern": "\\binterested (on|about|for)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Interested in. The other prepositions are tourists here.",
+   "fixTemplate": "interested in",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "responsible-of",
+   "pattern": "\\bresponsible of\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Responsible for a task, responsible to a person. Never of.",
+   "fixTemplate": "responsible for",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "similar-with",
+   "pattern": "\\bsimilar (with|than)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Similar to. Than belongs to comparatives.",
+   "fixTemplate": "similar to",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "different-than",
+   "pattern": "\\bdifferent than\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 1,
+   "message": "British academic style prefers different from or different to. Than is an American habit.",
+   "fixTemplate": "different from",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "identical-with",
+   "pattern": "\\bidentical (with|than)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Identical to.",
+   "fixTemplate": "identical to",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "superior-than",
+   "pattern": "\\b(superior|inferior|senior|junior) than\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "These Latin comparatives take to, not than: superior to, senior to.",
+   "fixTemplate": "$1 to",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "prefer-than",
+   "pattern": "\\bprefer (\\w+) than\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Prefer takes to: prefer tea to coffee.",
+   "fixTemplate": "prefer $1 to",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "arrive-to",
+   "pattern": "\\b(arrive|arrives|arrived|arriving) to\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Arrive at a place, arrive in a city or country. Never arrive to.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "reach-to-at",
+   "pattern": "\\b(reach|reaches|reached|reaching) (to|at) (the|a|an|home|school|university|station|airport|office|city|town|village|house)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Reach takes a direct object: reach the station.",
+   "fixTemplate": "$1 $3",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "enter-into-place",
+   "pattern": "\\b(enter|enters|entered|entering) (into|in) (the|a|an) (room|house|building|school|university|office|hall|class|classroom|city|town|country|garden|library|hospital|church|mosque|temple)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Enter a place, without into. Enter into is for agreements.",
+   "fixTemplate": "$1 $3 $4",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "exit-from",
+   "pattern": "\\b(exit|exits|exited|exiting) from (the|a|an)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Exit takes a direct object: exit the building.",
+   "fixTemplate": "$1 $3",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "go-to-home",
+   "pattern": "\\b(go|goes|going|went|come|comes|coming|came|return|returns|returned|returning) to home\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Home here is an adverb and needs no to: go home, return home.",
+   "fixTemplate": "$1 home",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "cope-up",
+   "pattern": "\\bcope up\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "One copes with a problem. Up is doing nothing; remove it.",
+   "fixTemplate": "cope",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "accused-for",
+   "pattern": "\\baccused (for|with)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Accused of a crime.",
+   "fixTemplate": "accused of",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "guilty-for",
+   "pattern": "\\b(guilty|innocent) for\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Guilty of, innocent of.",
+   "fixTemplate": "$1 of",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "aware-about",
+   "pattern": "\\b(aware|conscious) (about|for)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Aware of, conscious of.",
+   "fixTemplate": "$1 of",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "proud-from",
+   "pattern": "\\b(proud|jealous) (from|with)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Proud of, jealous of.",
+   "fixTemplate": "$1 of",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "famous-of",
+   "pattern": "\\bfamous of\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Famous for a work, famous as a person. Never of.",
+   "fixTemplate": "famous for",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "capable-to",
+   "pattern": "\\bcapable to\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Capable of doing something. The of and the -ing travel together.",
+   "fixTemplate": "capable of",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "succeed-to",
+   "pattern": "\\bsucceed(s|ed|ing)? to\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Succeed in doing something.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "prevent-to",
+   "pattern": "\\bprevent(s|ed|ing)? (him|her|them|us|me|you|it) to\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Prevent someone from doing something.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "result-to",
+   "pattern": "\\bresult(s|ed)? to\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Result in an outcome; result from a cause. Result to is neither.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "on-yesterday",
+   "pattern": "\\b(on|in|at) (yesterday|tomorrow|today|tonight)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Yesterday, today and tomorrow need no preposition in front of them.",
+   "fixTemplate": "$2",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "in-the-other-hand",
+   "pattern": "\\bin the other hand\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The phrase is on the other hand.",
+   "fixTemplate": "on the other hand",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "according-to-me",
+   "pattern": "\\baccording to (me|us)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "According to is for other sources. For your own view, write in this view or simply state it.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "listen-object",
+   "pattern": "\\blisten (me|him|her|them|us|you|the|a|an|this|that|music|radio)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Listen to. The to is not optional decoration.",
+   "fixTemplate": "listen to $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "wait-object",
+   "pattern": "\\bwait (me|him|her|them|us|you)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Wait for a person.",
+   "fixTemplate": "wait for $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "ask-to-person",
+   "pattern": "\\bask to (him|her|them|me|us|you)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Ask a person directly: ask him, not ask to him.",
+   "fixTemplate": "ask $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "tell-to-person",
+   "pattern": "\\btell to (him|her|them|me|us|you)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Tell a person directly: tell him, not tell to him.",
+   "fixTemplate": "tell $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "say-person",
+   "pattern": "\\b(say|says|said) (me|him|her|them|us|you)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Say something, tell someone. The person after said needs told.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "explain-person",
+   "pattern": "\\bexplain (me|him|her|them|us|you) (the|a|an|this|that|it|how|why|what)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Explain the rule to me. The person comes after the thing explained.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "search-abstract",
+   "pattern": "\\bsearch (information|knowledge|help|job|work|evidence|truth)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Search for information; search a place. The for marks the quarry.",
+   "fixTemplate": "search for $1",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/prepositions-in-on-and-at-time-and.html"
+  },
+  {
+   "id": "make-person-to",
+   "pattern": "\\b(make|makes|made) (him|her|them|us|me|you|it) to (\\w+)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Make takes the bare infinitive: make him go, not make him to go.",
+   "fixTemplate": "$1 $2 $3",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/gerunds-and-infinitives-rules-verb.html"
+  },
+  {
+   "id": "let-person-to",
+   "pattern": "\\blet (him|her|them|us|me|you|it) to (\\w+)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Let takes the bare infinitive: let him go.",
+   "fixTemplate": "let $1 $2",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/gerunds-and-infinitives-rules-verb.html"
+  },
+  {
+   "id": "make-research",
+   "pattern": "\\b(make|makes|made|making) (a )?(research|homework)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Research and homework are done, not made. Do research, do homework.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "do-mistake",
+   "pattern": "\\b(do|does|did|doing) (a|an) (mistake|effort|decision|attempt|choice|comment|comparison|discovery|excuse|guess|impression|list|mention|note|offer|plan|point|prediction|promise|proposal|reference|remark|request|speech|statement|suggestion|summary|visit|appointment|arrangement|contribution|difference|exception|inquiry|judgement|journey)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "These nouns collocate with make: make a mistake, make a decision.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "between-you-and-i",
+   "pattern": "\\b([Bb]etween) you and I\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Between is a preposition and takes object pronouns: between you and me.",
+   "fixTemplate": "$1 you and me",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "for-you-and-i",
+   "pattern": "\\bfor (you and I|he and I|she and I)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "After a preposition, use object pronouns: for you and me.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "object-pronoun-subject",
+   "pattern": "\\b(him|her|them|us) (is|was|are|were|has|have|does|did)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Object pronouns cannot be subjects. He, she, they and we do that job.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "me-and-subject",
+   "pattern": "^Me and [^,.]{0,30}?\\b(went|came|discussed|wrote|said|think|believe|agree|disagreed|decided|chose|took|saw|met|found|left|started|finished|worked|studied|played|lived|travelled|traveled)\\b",
+   "flags": "m",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Me cannot be a subject, even with company. My friend and I discussed it.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "whom-subject",
+   "pattern": "\\bwhom (is|was|are|were|has|have|does|did)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Whom is an object. As a subject the word is who.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "myself-subject",
+   "pattern": "\\bmyself (is|was|has|does)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Myself is a reflexive, not a subject. I is the word you want.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "double-negative-verb",
+   "pattern": "\\b(don't|doesn't|didn't|can't|cannot|won't|isn't|aren't|wasn't|weren't|haven't|hasn't) (have|has|had|get|got|know|see|want|need|do|say|find) (no|nothing|nobody|none|nowhere)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Two negatives make a muddle. One negative per clause: did not have any, or had no.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "double-negative-not",
+   "pattern": "\\bnot (have|has|had|know|see|want|need|get|got|find|do) (nothing|nobody|nowhere|none|no)\\b|\\bnot (never|nothing|nobody|nowhere)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Two negatives in one clause cancel or confuse. Keep one.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "cant-hardly",
+   "pattern": "\\b(can't|cannot|couldn't) (hardly|scarcely|barely)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Hardly is already negative. Can hardly is the phrase.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "hardly-no",
+   "pattern": "\\b(hardly|scarcely|barely) (no|never|nothing|nobody)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Hardly, scarcely and barely are already negative. One negative is enough.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "much-plural",
+   "pattern": "\\bmuch (students|books|teachers|people|children|men|women|essays|papers|articles|studies|ideas|words|sentences|paragraphs|chapters|pages|lines|questions|answers|reasons|ways|things|times|results|authors|poets|writers|readers|researchers|scholars|critics|items|errors|mistakes|examples|factors|points|views|claims|theories|methods|approaches)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Much goes with uncountable nouns. Countable plurals take many.",
+   "fixTemplate": "many $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "many-uncountable",
+   "pattern": "\\bmany (information|advice|research|evidence|knowledge|furniture|equipment|money|water|time|work|progress|traffic|music|poetry|literature|homework|vocabulary|grammar|education|health|wealth|happiness|importance|significance)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Many goes with countable plurals. Uncountable nouns take much.",
+   "fixTemplate": "much $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "less-countable",
+   "pattern": "\\bless (students|books|teachers|people|children|men|women|essays|papers|articles|studies|ideas|words|sentences|paragraphs|chapters|pages|lines|questions|answers|reasons|ways|things|times|results|authors|poets|writers|readers|researchers|scholars|critics|items|errors|mistakes|examples|factors|points|views|claims|theories|methods|approaches)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Countable things take fewer: fewer students, fewer errors. Less is for amounts.",
+   "fixTemplate": "fewer $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "fewer-uncountable",
+   "pattern": "\\bfewer (information|advice|research|evidence|knowledge|furniture|equipment|money|water|time|work|progress|traffic|music|poetry|literature|homework|vocabulary|grammar|education|health|wealth|happiness|importance|significance)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Uncountable amounts take less: less time, less evidence.",
+   "fixTemplate": "less $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "amount-of-plural",
+   "pattern": "\\bamount of (students|books|teachers|people|children|men|women|essays|papers|articles|studies|ideas|words|sentences|paragraphs|chapters|pages|lines|questions|answers|reasons|ways|things|times|results|authors|poets|writers|readers|researchers|scholars|critics|items|errors|mistakes|examples|factors|points|views|claims|theories|methods|approaches)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Countable things take number of: the number of students.",
+   "fixTemplate": "number of $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "number-of-uncountable",
+   "pattern": "\\bnumber of (information|advice|research|evidence|knowledge|furniture|equipment|money|water|time|work|progress|traffic|music|poetry|literature|homework|vocabulary|grammar|education|health|wealth|happiness|importance|significance)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Uncountable amounts take amount of: the amount of evidence.",
+   "fixTemplate": "amount of $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "each-plural",
+   "pattern": "\\beach (students|books|teachers|people|children|men|women|essays|papers|articles|studies|ideas|words|sentences|paragraphs|chapters|pages|lines|questions|answers|reasons|ways|things|times|results|authors|poets|writers|readers|researchers|scholars|critics|items|errors|mistakes|examples|factors|points|views|claims|theories|methods|approaches)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Each is followed by a singular noun: each student, each essay.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "every-plural",
+   "pattern": "\\bevery (students|books|teachers|people|children|men|women|essays|papers|articles|studies|ideas|words|sentences|paragraphs|chapters|pages|lines|questions|answers|reasons|ways|things|times|results|authors|poets|writers|readers|researchers|scholars|critics|items|errors|mistakes|examples|factors|points|views|claims|theories|methods|approaches)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Every is followed by a singular noun: every student, every essay.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "these-singular",
+   "pattern": "\\b(these|those) (student|book|teacher|idea|word|sentence|paragraph|chapter|page|line|essay|paper|article|study|person|child|man|woman|thing|reason|way|time|result|author|poet|writer|reader|researcher|scholar|critic|item|error|mistake|example|factor|point|view|claim|theory|method|approach|novel|play|poem|story)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "These and those need plural nouns. One item takes this or that.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "this-plural",
+   "pattern": "\\bthis (students|books|teachers|people|children|men|women|essays|papers|articles|studies|ideas|words|sentences|paragraphs|chapters|pages|lines|questions|answers|reasons|ways|things|times|results|authors|poets|writers|readers|researchers|scholars|critics|items|errors|mistakes|examples|factors|points|views|claims|theories|methods|approaches)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "This needs a singular noun. Plurals take these.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "one-of-singular",
+   "pattern": "\\bone of (the|these|those|my|his|her|their|our|your) (student|book|teacher|idea|word|sentence|paragraph|chapter|page|line|essay|paper|article|study|person|child|man|woman|thing|reason|way|time|result|author|poet|writer|reader|researcher|scholar|critic|item|error|mistake|example|factor|point|view|claim|theory|method|approach|novel|play|poem|story)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "One of needs a plural noun after it: one of the students.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "these-kind-of",
+   "pattern": "\\b(these|those) (kind|sort|type) of\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "These kinds, or this kind. The demonstrative and the noun must agree.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "this-kinds-of",
+   "pattern": "\\bthis (kinds|sorts|types) of\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "This kind, or these kinds. The demonstrative and the noun must agree.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "the-both",
+   "pattern": "\\bthe both\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Both needs no the in front of it here: both students, both of them.",
+   "fixTemplate": "both",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "kind-of-a",
+   "pattern": "\\b(kind|sort) of a\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Kind of a is conversational. In academic prose, name the kind or cut the phrase.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "their-is",
+   "pattern": "\\btheir (is|are|was|were|has|have)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Their shows possession. The word you want is there.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "your-verb",
+   "pattern": "\\byour (welcome|right|wrong|going|coming|doing|being|joking|kidding)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Your shows possession. You are is written you're.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/apostrophes-made-simple-possession-and.html"
+  },
+  {
+   "id": "youre-noun",
+   "pattern": "\\byou're (house|book|car|friend|teacher|student|work|essay|paper|idea|argument|point|view|opinion|name|age|job|school|university|family|mother|father|brother|sister)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "You're means you are. Possession is your.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/apostrophes-made-simple-possession-and.html"
+  },
+  {
+   "id": "whose-verb",
+   "pattern": "\\bwhose (going|coming|doing|being)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Whose shows possession. Who is is written who's.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/apostrophes-made-simple-possession-and.html"
+  },
+  {
+   "id": "whos-noun",
+   "pattern": "\\bwho's (book|house|car|essay|paper|idea|argument|work|name|job|fault|responsibility)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Who's means who is. Possession is whose.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/apostrophes-made-simple-possession-and.html"
+  },
+  {
+   "id": "its-verb",
+   "pattern": "\\bits (is|was|has|been|going|important|clear|evident|necessary|possible|difficult|easy|true|obvious|worth|a|an|the)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Its shows possession. It is is written it's, though formal writing spells it out.",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/apostrophes-made-simple-possession-and.html"
+  },
+  {
+   "id": "its-apostrophe",
+   "pattern": "\\bits'\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Its never takes an apostrophe. It's means it is; its means belonging to it.",
+   "fixTemplate": "its",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/apostrophes-made-simple-possession-and.html"
+  },
+  {
+   "id": "plural-apostrophe",
+   "pattern": "\\b(book|student|teacher|writer|author|poet|essay|paper|idea|word|sentence|paragraph|chapter|page|line|story|novel|play|poem|apple|banana|cat|dog)'s (are|were|have)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "A plain plural takes no apostrophe: the books are, not the book's are.",
+   "fixTemplate": "$1s $2",
+   "lessonUrl": "https://www.authormasoncarter.com/2026/12/apostrophes-made-simple-possession-and.html"
+  },
+  {
+   "id": "to-much",
+   "pattern": "\\bto (much|many|late|early|far|often|soon|good|bad|big|small|hard|easy|difficult|important|long|short|high|low|fast|slow|young|old|hot|cold)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Too means excessively or also. To is the preposition.",
+   "fixTemplate": "too $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "comparative-then",
+   "pattern": "\\b(better|worse|more|less|greater|higher|lower|bigger|smaller|faster|slower|older|younger|rather|other) then\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Comparisons take than. Then is for time.",
+   "fixTemplate": "$1 than",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "as-than",
+   "pattern": "\\bas (good|bad|big|small|much|many|far|soon|well|important|difficult|easy) than\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "As pairs with as: as good as. Than belongs to comparatives.",
+   "fixTemplate": "as $1 as",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "the-affect-of",
+   "pattern": "\\bthe affect of\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Affect is usually the verb, effect the noun: the effect of the policy.",
+   "fixTemplate": "the effect of",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "have-an-affect",
+   "pattern": "\\bhave an affect\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Have an effect. Affect is the verb.",
+   "fixTemplate": "have an effect",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "will-effect",
+   "pattern": "\\bwill effect\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Will affect, unless you mean bring into being. Effect as a verb means to cause something to happen.",
+   "fixTemplate": "will affect",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "effected-by",
+   "pattern": "\\beffected by\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Affected by. Effected means brought about, a rarer beast.",
+   "fixTemplate": "affected by",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "principle-reason",
+   "pattern": "\\bthe principle (reason|cause|factor|aim|purpose|role|character|difference|source|means|method|argument|concern|focus|objective|advantage|disadvantage|problem|question|issue)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Principal means main; principle is a rule. The principal reason.",
+   "fixTemplate": "the principal $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "school-principle",
+   "pattern": "\\bschool principle\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The head of a school is the principal. A principle is a rule.",
+   "fixTemplate": "school principal",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "weather-or-not",
+   "pattern": "\\bweather or not\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Whether or not. Weather is rain and sunshine.",
+   "fixTemplate": "whether or not",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "loose-weight",
+   "pattern": "\\bloose (weight|money|time|patience|hope|control|interest|faith|confidence|ground|touch|sight|track|heart|sleep|appetite)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Lose is the verb; loose means not tight.",
+   "fixTemplate": "lose $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "advice-verb",
+   "pattern": "\\badvice (me|him|her|them|us|you)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Advice is the noun, advise the verb: advise me.",
+   "fixTemplate": "advise $1",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "could-care-less",
+   "pattern": "\\bcould care less\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "The phrase is could not care less. Could care less means some caring remains.",
+   "fixTemplate": "could not care less",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "intensive-purposes",
+   "pattern": "\\bfor all intensive purposes\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The phrase is for all intents and purposes.",
+   "fixTemplate": "for all intents and purposes",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "baited-breath",
+   "pattern": "\\bbaited breath\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Bated breath, from abated. No bait is involved.",
+   "fixTemplate": "bated breath",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "wet-appetite",
+   "pattern": "\\bwet (your|his|her|their|our|my|the) appetite\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Whet the appetite, as one whets a blade.",
+   "fixTemplate": "whet $1 appetite",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "peak-interest",
+   "pattern": "\\bpeak(s|ed)? (my|your|his|her|their|our) interest\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Pique the interest. Peak is a summit.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "tow-the-line",
+   "pattern": "\\btow the line\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Toe the line, from standing at the mark. Nothing is towed.",
+   "fixTemplate": "toe the line",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "deep-seeded",
+   "pattern": "\\bdeep-seeded\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "Deep-seated, like a plant with deep roots in the soil of the phrase.",
+   "fixTemplate": "deep-seated",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "hone-in-on",
+   "pattern": "\\bhone in on\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 1,
+   "message": "The older phrase is home in on, like a pigeon. Hone means sharpen.",
+   "fixTemplate": "home in on",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "try-and",
+   "pattern": "\\btry and (do|get|make|find|see|go|come|take|give|write|read|understand|remember|explain|help|avoid|keep|show|prove|define|describe|analyse|analyze)\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Formal style prefers try to. Try and is conversation.",
+   "fixTemplate": "try to $1"
+  },
+  {
+   "id": "where-to-redundant",
+   "pattern": "\\bwhere (is|are|was|were) (you|they|we|he|she) (going|coming|heading) to\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Where already asks the destination. The final to is luggage."
+  },
+  {
+   "id": "comma-splice-however",
+   "pattern": "([a-z]), however,",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "However joining two clauses needs a semicolon before it: clause; however, clause.",
+   "fixTemplate": "$1; however,",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "comma-splice-therefore",
+   "pattern": "([a-z]), therefore,",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 1,
+   "message": "Therefore joining two clauses usually takes a semicolon before it.",
+   "fixTemplate": "$1; therefore,",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "comma-splice",
+   "pattern": "\\b(I|he|she|it|we|they|you|this|that) (is|are|was|were|has|have|had|does|do|did|can|could|will|would|should|must|may|might) [^,.;:!?]{3,60}, (I|he|she|it|we|they|you|this|that) (is|are|was|were|has|have|had|does|do|did|can|could|will|would|should|must)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Possible comma splice: two complete clauses joined by a comma alone. Use a full stop, a semicolon or a conjunction.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "fragment-subordinate",
+   "pattern": "^(Because|Although|Though|While|Unless|Whereas|Since|When|If) [^,.?!]{5,80}\\.$",
+   "flags": "m",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Possible sentence fragment: a subordinate clause standing alone. Attach it to a main clause.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "fragment-relative",
+   "pattern": "^(Which|Who|Whom) [^,.?!]{3,70}\\.$",
+   "flags": "m",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Possible sentence fragment: a relative clause standing alone. Attach it to the noun it describes.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "double-subject",
+   "pattern": "\\b(The|This|That|My|His|Her|Their) (\\w+), (it|he|she|they) (is|was|are|were)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Double subject. One subject per clause is the ration.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "parallel-gerund-infinitive",
+   "pattern": "\\b(\\w+ing), (\\w+ing) and to (\\w+)\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Broken parallel structure. Keep the list in one shape: reading, writing and revising.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "for-ago",
+   "pattern": "\\bfor (two|three|four|five|six|seven|eight|nine|ten|\\d+) (years|months|weeks|days|hours) ago\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "For measures duration, ago points backwards. Choose one: for two years, or two years ago.",
+   "lessonUrl": "https://www.authormasoncarter.com/search/label/Grammar%20Lab"
+  },
+  {
+   "id": "first-person",
+   "pattern": "\\b(I|We|we|My|my|Our|our|Me|me|us|Mine|mine|Ours|ours)\\b",
+   "flags": "",
+   "category": "academic",
+   "severity": 1,
+   "message": "First person. Many academic styles prefer the impersonal voice; check your department guide before keeping it."
+  },
+  {
+   "id": "second-person",
+   "pattern": "\\b(you|your|yours|yourself|yourselves)\\b",
+   "flags": "i",
+   "category": "academic",
+   "severity": 1,
+   "message": "Second person addresses the reader like a conversation. Academic prose usually keeps its distance."
+  },
+  {
+   "id": "i-think",
+   "pattern": "\\bI (think|believe|feel|suppose|guess|reckon)\\b",
+   "flags": "",
+   "category": "academic",
+   "severity": 2,
+   "message": "I think is an opinion label. State the claim and support it with evidence instead."
+  },
+  {
+   "id": "exclamation",
+   "pattern": "!+",
+   "flags": "",
+   "category": "academic",
+   "severity": 2,
+   "message": "Exclamation marks have no place in academic prose. If the point is strong, the evidence will shout for you."
+  },
+  {
+   "id": "rhetorical-question",
+   "pattern": "\\?",
+   "flags": "",
+   "category": "academic",
+   "severity": 1,
+   "message": "Questions in academic writing should be genuine research questions, not rhetorical decoration."
+  },
+  {
+   "id": "unattributed-claim",
+   "pattern": "\\b(some|many|various|numerous|several|most) (people|researchers|scholars|studies|critics|experts|scientists) (say|believe|argue|think|claim|suggest)\\b",
+   "flags": "i",
+   "category": "academic",
+   "severity": 2,
+   "message": "Unattributed claim. Which researchers, in which study? Name them and cite them."
+  },
+  {
+   "id": "passive-attribution",
+   "pattern": "\\bit is (said|believed|known|argued|thought|claimed|reported) that\\b",
+   "flags": "i",
+   "category": "academic",
+   "severity": 1,
+   "message": "Said by whom? Attribute the claim to a named source."
+  },
+  {
+   "id": "studies-show-uncited",
+   "pattern": "\\bstudies (show|prove|suggest|indicate|demonstrate)\\b(?![^.]{0,50}\\()",
+   "flags": "i",
+   "category": "academic",
+   "severity": 1,
+   "message": "Studies show is a claim in search of a citation. Add the reference."
+  },
+  {
+   "id": "double-hedge",
+   "pattern": "\\b(may|might|could) (possibly|perhaps|maybe|potentially)\\b",
+   "flags": "i",
+   "category": "academic",
+   "severity": 2,
+   "message": "Double hedging. One cautious word is caution; two is fog."
+  },
+  {
+   "id": "seems-maybe",
+   "pattern": "\\b(seems|appears) (that )?(maybe|perhaps|possibly)\\b",
+   "flags": "i",
+   "category": "academic",
+   "severity": 2,
+   "message": "Double hedging. Seems already hedges; perhaps is surplus."
+  },
+  {
+   "id": "everyone-knows",
+   "pattern": "\\b(everyone|everybody|we all) knows\\b",
+   "flags": "i",
+   "category": "academic",
+   "severity": 2,
+   "message": "Everyone knows is not a citation. If it is known, cite who established it."
+  },
+  {
+   "id": "as-we-all-know",
+   "pattern": "\\bas we all know\\b",
+   "flags": "i",
+   "category": "academic",
+   "severity": 2,
+   "message": "As we all know is not evidence. Cite the source or cut the claim."
+  },
+  {
+   "id": "needless-to-say",
+   "pattern": "\\bneedless to say\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "If it is needless to say, do not say it. Cut the phrase.",
+   "fixTemplate": ""
+  },
+  {
+   "id": "it-goes-without-saying",
+   "pattern": "\\bit goes without saying\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Then let it go without saying. Cut the phrase.",
+   "fixTemplate": ""
+  },
+  {
+   "id": "passive-by",
+   "pattern": "\\b(is|are|was|were) (\\w+ed|done|made|taken|given|shown|known|seen|written|chosen|broken|spoken|driven|eaten|forgotten|grown|thrown|worn|begun|sung|swum) by\\b",
+   "flags": "i",
+   "category": "academic",
+   "severity": 1,
+   "message": "Passive voice with the agent named. Consider making the agent the subject: the committee approved it, not it was approved by the committee."
+  },
+  {
+   "id": "nominalisation-make",
+   "pattern": "\\b(make|makes|made|making) (a|an|the) (decision|analysis|examination|investigation|comparison|assessment|evaluation|observation|consideration|contribution|improvement|adjustment)\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Nominalisation. The verb is hiding inside the noun: decide, analyse, examine, investigate."
+  },
+  {
+   "id": "nominalisation-give",
+   "pattern": "\\b(give|gives|gave|giving) (a|an) (description|explanation|analysis|account|summary|overview)\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Nominalisation. Describe, explain, analyse: let the verb do the work."
+  },
+  {
+   "id": "nominalisation-conduct",
+   "pattern": "\\b(conduct|conducts|conducted|conducting) (a|an) (analysis|investigation|examination|assessment|evaluation|review)\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Nominalisation. Analyse, investigate, examine, assess: one verb beats a verb plus noun."
+  },
+  {
+   "id": "number-under-ten",
+   "pattern": "(?<!\\d)(?<!Figure |Table |Chapter |Page |Section |Part |Act |Scene |Line |number |No\\. )([1-9])(?![\\d.%]|\\s+(January|February|March|April|May|June|July|August|September|October|November|December))",
+   "flags": "",
+   "category": "academic",
+   "severity": 1,
+   "message": "Academic prose usually spells out numbers under ten: three students, not 3 students. Figures, tables and chapters are exempt."
+  },
+  {
+   "id": "informal-opener",
+   "pattern": "^\\s*(So|Well),?\\s",
+   "flags": "m",
+   "category": "academic",
+   "severity": 2,
+   "message": "So and Well open conversations, not paragraphs. Begin with the point."
+  },
+  {
+   "id": "due-to-the-fact",
+   "pattern": "\\bdue to the fact that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Five words doing the work of because.",
+   "fixTemplate": "because"
+  },
+  {
+   "id": "in-order-to",
+   "pattern": "\\bin order to\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "In order to is to with a tie on. Use to.",
+   "fixTemplate": "to"
+  },
+  {
+   "id": "in-spite-of-fact",
+   "pattern": "\\bin spite of the fact that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Although says it in one word.",
+   "fixTemplate": "although"
+  },
+  {
+   "id": "despite-the-fact",
+   "pattern": "\\bdespite the fact that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Although says it in one word.",
+   "fixTemplate": "although"
+  },
+  {
+   "id": "at-this-point-in-time",
+   "pattern": "\\bat this point in time\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Now. The word you want is now.",
+   "fixTemplate": "now"
+  },
+  {
+   "id": "in-the-event-that",
+   "pattern": "\\bin the event that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "If. Two letters, same meaning.",
+   "fixTemplate": "if"
+  },
+  {
+   "id": "with-regard-to",
+   "pattern": "\\bwith regard to\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Regarding, or about. With regard to is padding.",
+   "fixTemplate": "regarding"
+  },
+  {
+   "id": "in-terms-of",
+   "pattern": "\\bin terms of\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "In terms of usually hides the real relation. Say how the things connect."
+  },
+  {
+   "id": "the-fact-that",
+   "pattern": "\\bthe fact that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "The fact that is usually scaffolding. That alone, or nothing, will hold the sentence."
+  },
+  {
+   "id": "important-to-note",
+   "pattern": "\\bit is important to note that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "If it is important, the sentence will show it. Cut the announcement.",
+   "fixTemplate": ""
+  },
+  {
+   "id": "should-be-noted",
+   "pattern": "\\bit should be noted that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Note it by writing it. Cut the announcement.",
+   "fixTemplate": ""
+  },
+  {
+   "id": "no-doubt-that",
+   "pattern": "\\bthere is no doubt that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Undoubtedly, or better, evidence.",
+   "fixTemplate": "undoubtedly"
+  },
+  {
+   "id": "large-number-of",
+   "pattern": "\\ba large number of\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Many. Or give the number.",
+   "fixTemplate": "many"
+  },
+  {
+   "id": "majority-of",
+   "pattern": "\\ba majority of\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Most is shorter and clearer.",
+   "fixTemplate": "most"
+  },
+  {
+   "id": "near-future",
+   "pattern": "\\bin the near future\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Soon, or give a date.",
+   "fixTemplate": "soon"
+  },
+  {
+   "id": "prior-to",
+   "pattern": "\\bprior to\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Before is the plainer word.",
+   "fixTemplate": "before"
+  },
+  {
+   "id": "subsequent-to",
+   "pattern": "\\bsubsequent to\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "After is the plainer word.",
+   "fixTemplate": "after"
+  },
+  {
+   "id": "as-a-result-of",
+   "pattern": "\\bas a result of\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Because of is shorter.",
+   "fixTemplate": "because of"
+  },
+  {
+   "id": "for-the-purpose-of",
+   "pattern": "\\bfor the purpose of\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "For, or to. Purpose does not need announcing.",
+   "fixTemplate": "for"
+  },
+  {
+   "id": "in-the-process-of",
+   "pattern": "\\bin the process of\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "While, or the verb alone: while writing, not in the process of writing."
+  },
+  {
+   "id": "take-into-consideration",
+   "pattern": "\\btake into consideration\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Consider. One word, same job.",
+   "fixTemplate": "consider"
+  },
+  {
+   "id": "come-to-conclusion",
+   "pattern": "\\bcome to the conclusion that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Conclude that. Arrive at the verb faster.",
+   "fixTemplate": "conclude that"
+  },
+  {
+   "id": "has-the-ability",
+   "pattern": "\\b(has|have|had) the ability to\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Can. Ability does not need a frame.",
+   "fixTemplate": "can"
+  },
+  {
+   "id": "is-able-to",
+   "pattern": "\\b(is|are|was|were) able to\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Can or could is leaner: can swim, could swim."
+  },
+  {
+   "id": "are-in-agreement",
+   "pattern": "\\b(is|are|was|were) in agreement\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Agree. The noun is hiding the verb again.",
+   "fixTemplate": "agree"
+  },
+  {
+   "id": "make-an-assumption",
+   "pattern": "\\bmake(s|d)? an assumption\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Assume. One verb, no scaffolding.",
+   "fixTemplate": "assume"
+  },
+  {
+   "id": "reach-a-decision",
+   "pattern": "\\breach(es|ed)? a decision\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Decide. Shorter journey, same destination.",
+   "fixTemplate": "decide"
+  },
+  {
+   "id": "arrive-at-conclusion",
+   "pattern": "\\barrive(s|d)? at a conclusion\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Conclude. Shorter journey, same destination.",
+   "fixTemplate": "conclude"
+  },
+  {
+   "id": "provide-explanation",
+   "pattern": "\\bprovide(s|d)? an explanation\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Explain. The verb was there all along.",
+   "fixTemplate": "explain"
+  },
+  {
+   "id": "offer-suggestion",
+   "pattern": "\\boffer(s|ed)? a suggestion\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Suggest. One word does it.",
+   "fixTemplate": "suggest"
+  },
+  {
+   "id": "it-is-adj-that",
+   "pattern": "\\bIt is (important|necessary|essential|clear|evident|obvious|interesting|worth noting) that\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "It is clear that is a drumroll. State the point directly and let the evidence carry it."
+  },
+  {
+   "id": "there-is-opener",
+   "pattern": "^There (is|are|was|were)\\b",
+   "flags": "m",
+   "category": "style",
+   "severity": 1,
+   "message": "There is openings bury the subject. Start with the thing itself: three problems remain, not there are three problems."
+  },
+  {
+   "id": "redundant-free-gift",
+   "pattern": "\\bfree gift\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "A gift is free by definition. One of these words is unemployed.",
+   "fixTemplate": "gift"
+  },
+  {
+   "id": "redundant-past-history",
+   "pattern": "\\bpast history\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "History is past by definition.",
+   "fixTemplate": "history"
+  },
+  {
+   "id": "redundant-repeat-again",
+   "pattern": "\\brepeat again\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Repeat already means say again.",
+   "fixTemplate": "repeat"
+  },
+  {
+   "id": "redundant-return-back",
+   "pattern": "\\breturn back\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Return already means go back.",
+   "fixTemplate": "return"
+  },
+  {
+   "id": "redundant-revert-back",
+   "pattern": "\\brevert back\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Revert already means go back.",
+   "fixTemplate": "revert"
+  },
+  {
+   "id": "redundant-refer-back",
+   "pattern": "\\brefer back\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Refer usually suffices; back only if returning to an earlier point.",
+   "fixTemplate": "refer"
+  },
+  {
+   "id": "redundant-advance-planning",
+   "pattern": "\\badvance planning\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Planning is advance by nature.",
+   "fixTemplate": "planning"
+  },
+  {
+   "id": "redundant-basic-fundamentals",
+   "pattern": "\\bbasic fundamentals\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Fundamentals are basic by definition.",
+   "fixTemplate": "fundamentals"
+  },
+  {
+   "id": "redundant-brief-summary",
+   "pattern": "\\bbrief summary\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "A summary is brief by definition.",
+   "fixTemplate": "summary"
+  },
+  {
+   "id": "redundant-combined-together",
+   "pattern": "\\bcombined together\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Combined already means put together.",
+   "fixTemplate": "combined"
+  },
+  {
+   "id": "redundant-cooperate-together",
+   "pattern": "\\bcooperate together\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Cooperate already implies together.",
+   "fixTemplate": "cooperate"
+  },
+  {
+   "id": "redundant-collaborate-together",
+   "pattern": "\\bcollaborate together\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Collaborate already implies together.",
+   "fixTemplate": "collaborate"
+  },
+  {
+   "id": "redundant-each-and-every",
+   "pattern": "\\beach and every\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Each or every. Both together is emphasis without content.",
+   "fixTemplate": "every"
+  },
+  {
+   "id": "redundant-end-result",
+   "pattern": "\\bend result\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Result is the end. End result is a result with a hat.",
+   "fixTemplate": "result"
+  },
+  {
+   "id": "redundant-exact-same",
+   "pattern": "\\bexact same\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Same already means exact. Choose one.",
+   "fixTemplate": "same"
+  },
+  {
+   "id": "redundant-final-outcome",
+   "pattern": "\\bfinal outcome\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "An outcome is final by definition.",
+   "fixTemplate": "outcome"
+  },
+  {
+   "id": "redundant-first-began",
+   "pattern": "\\bfirst began\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Began already marks the first moment.",
+   "fixTemplate": "began"
+  },
+  {
+   "id": "redundant-foreign-imports",
+   "pattern": "\\bforeign imports\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Imports are foreign by definition.",
+   "fixTemplate": "imports"
+  },
+  {
+   "id": "redundant-future-plans",
+   "pattern": "\\bfuture plans\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Plans face the future by definition.",
+   "fixTemplate": "plans"
+  },
+  {
+   "id": "redundant-joint-collaboration",
+   "pattern": "\\bjoint collaboration\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Collaboration is joint by definition.",
+   "fixTemplate": "collaboration"
+  },
+  {
+   "id": "redundant-major-breakthrough",
+   "pattern": "\\bmajor breakthrough\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "A breakthrough is major by definition, or it is just progress.",
+   "fixTemplate": "breakthrough"
+  },
+  {
+   "id": "redundant-merge-together",
+   "pattern": "\\bmerge together\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Merge already means join together.",
+   "fixTemplate": "merge"
+  },
+  {
+   "id": "redundant-mutual-cooperation",
+   "pattern": "\\bmutual cooperation\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Cooperation is mutual by definition.",
+   "fixTemplate": "cooperation"
+  },
+  {
+   "id": "redundant-new-innovation",
+   "pattern": "\\bnew innovation\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "An innovation is new by definition.",
+   "fixTemplate": "innovation"
+  },
+  {
+   "id": "redundant-period-of-time",
+   "pattern": "\\bperiod of time\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Period, or time. Together they mark time twice.",
+   "fixTemplate": "period"
+  },
+  {
+   "id": "redundant-personal-opinion",
+   "pattern": "\\bpersonal opinion\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "An opinion is personal by definition.",
+   "fixTemplate": "opinion"
+  },
+  {
+   "id": "redundant-plan-ahead",
+   "pattern": "\\bplan ahead\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Planning faces ahead by definition.",
+   "fixTemplate": "plan"
+  },
+  {
+   "id": "redundant-predict-in-advance",
+   "pattern": "\\bpredict in advance\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Prediction is advance by definition.",
+   "fixTemplate": "predict"
+  },
+  {
+   "id": "redundant-round-in-shape",
+   "pattern": "\\bround in shape\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Round is the shape. In shape is padding.",
+   "fixTemplate": "round"
+  },
+  {
+   "id": "redundant-small-in-size",
+   "pattern": "\\bsmall in size\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Small already reports the size.",
+   "fixTemplate": "small"
+  },
+  {
+   "id": "redundant-true-fact",
+   "pattern": "\\btrue fact\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "A fact is true by definition, or it is not a fact.",
+   "fixTemplate": "fact"
+  },
+  {
+   "id": "redundant-unexpected-surprise",
+   "pattern": "\\bunexpected surprise\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Surprises are unexpected by definition.",
+   "fixTemplate": "surprise"
+  },
+  {
+   "id": "redundant-visible-to-eye",
+   "pattern": "\\bvisible to the eye\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Visible covers it. The eye can rest.",
+   "fixTemplate": "visible"
+  },
+  {
+   "id": "redundant-warn-in-advance",
+   "pattern": "\\bwarn in advance\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Warning is advance by definition.",
+   "fixTemplate": "warn"
+  },
+  {
+   "id": "redundant-close-proximity",
+   "pattern": "\\bclose proximity\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Proximity is closeness. Close proximity is close closeness.",
+   "fixTemplate": "proximity"
+  },
+  {
+   "id": "redundant-absolutely-essential",
+   "pattern": "\\babsolutely essential\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Essential admits no degrees. Absolutely is decoration.",
+   "fixTemplate": "essential"
+  },
+  {
+   "id": "redundant-completely-finished",
+   "pattern": "\\bcompletely finished\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Finished is complete by definition.",
+   "fixTemplate": "finished"
+  },
+  {
+   "id": "redundant-past-memories",
+   "pattern": "\\bpast memories\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Memories are past by definition.",
+   "fixTemplate": "memories"
+  },
+  {
+   "id": "reason-why",
+   "pattern": "\\bthe reason why\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "The reason, or why. Both together is one too many.",
+   "fixTemplate": "the reason"
+  },
+  {
+   "id": "reason-is-because",
+   "pattern": "\\bthe reason is because\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "The reason is that. Because after reason repeats the logic.",
+   "fixTemplate": "the reason is that"
+  },
+  {
+   "id": "surrounded-on-all-sides",
+   "pattern": "\\bsurrounded on all sides\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Surrounded already means on all sides.",
+   "fixTemplate": "surrounded"
+  },
+  {
+   "id": "join-together",
+   "pattern": "\\bjoin together\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Join already implies together.",
+   "fixTemplate": "join"
+  },
+  {
+   "id": "gather-together",
+   "pattern": "\\bgather together\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Gather already implies together.",
+   "fixTemplate": "gather"
+  },
+  {
+   "id": "connect-together",
+   "pattern": "\\bconnect together\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Connect already implies together.",
+   "fixTemplate": "connect"
+  },
+  {
+   "id": "weak-intensifier",
+   "pattern": "\\b(very|really|quite|extremely) (\\w+)\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Weak intensifier. Cut it and strengthen the word it leans on: very tired becomes exhausted."
+  },
+  {
+   "id": "literally-hyperbole",
+   "pattern": "\\bliterally (died|exploded|starving|freezing|boiling|drowning|melting)\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "Literally means actually. Unless the event occurred, the word is lying."
+  },
+  {
+   "id": "cliche-day-and-age",
+   "pattern": "\\bin this day and age\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "A cliche. Today, or the actual period, says more.",
+   "fixTemplate": "today"
+  },
+  {
+   "id": "cliche-outside-box",
+   "pattern": "\\bthink outside the box\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "A cliche about originality, which is ironic. Say what the thinking involves."
+  },
+  {
+   "id": "cliche-game-changer",
+   "pattern": "\\bgame changer\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 2,
+   "message": "A cliche. Say what changed and for whom."
+  },
+  {
+   "id": "cliche-delve",
+   "pattern": "\\bdelve into\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Delve into is the hardest working cliche in recent essays. Examine, explore or analyse is fresher.",
+   "fixTemplate": "examine"
+  },
+  {
+   "id": "cliche-tapestry",
+   "pattern": "\\btapestry of\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Tapestry of is decoration. Name the mixture plainly."
+  },
+  {
+   "id": "cliche-crucial-role",
+   "pattern": "\\bplays a (crucial|pivotal|vital|key) role\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Plays a crucial role is a stock phrase. Say what the thing actually does."
+  },
+  {
+   "id": "cliche-shed-light",
+   "pattern": "\\bshed(s)? light on\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Shed light on is a stock phrase. Clarify or reveal is plainer."
+  },
+  {
+   "id": "cliche-realm-of",
+   "pattern": "\\bin the realm of\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "In the realm of is scenery. In, or within, does the job.",
+   "fixTemplate": "in"
+  },
+  {
+   "id": "cliche-when-it-comes-to",
+   "pattern": "\\bwhen it comes to\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "When it comes to is a long way round to regarding, or to nothing at all."
+  },
+  {
+   "id": "cliche-landscape",
+   "pattern": "\\bthe (literary|academic|political|cultural|digital|educational) landscape\\b",
+   "flags": "i",
+   "category": "style",
+   "severity": 1,
+   "message": "Landscape is scenery, not analysis. Name the field or the change."
+  },
+  {
+   "id": "space-before-punctuation",
+   "pattern": "\\s+([,.;:!?])",
+   "flags": "",
+   "category": "grammar",
+   "severity": 2,
+   "message": "No space before punctuation in English. The mark hugs the word before it.",
+   "fixTemplate": "$1"
+  },
+  {
+   "id": "double-space",
+   "pattern": " {2,}",
+   "flags": "",
+   "category": "style",
+   "severity": 1,
+   "message": "Double space. Modern typesetting uses one space between sentences.",
+   "fixTemplate": " "
+  },
+  {
+   "id": "missing-space-after-comma",
+   "pattern": "([a-z]),([a-z])",
+   "flags": "",
+   "category": "grammar",
+   "severity": 2,
+   "message": "A comma needs a space after it.",
+   "fixTemplate": "$1, $2"
+  },
+  {
+   "id": "missing-space-after-period",
+   "pattern": "([a-z])\\.([A-Z])",
+   "flags": "",
+   "category": "grammar",
+   "severity": 2,
+   "message": "A full stop needs a space after it before the next sentence.",
+   "fixTemplate": "$1. $2"
+  },
+  {
+   "id": "repeated-word",
+   "pattern": "\\b(?!had\\b|that\\b)(\\w+) \\1\\b",
+   "flags": "i",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The same word twice in a row. One of them is a stowaway.",
+   "fixTemplate": "$1"
+  },
+  {
+   "id": "lowercase-i",
+   "pattern": "(?<=\\s)i(?=[\\s.,;:!?'’])",
+   "flags": "",
+   "category": "grammar",
+   "severity": 3,
+   "message": "The pronoun I is always capital, however humble the writer.",
+   "fixTemplate": "I"
+  },
+  {
+   "id": "sentence-lowercase",
+   "pattern": "(?<!\\b(?:e\\.g|i\\.e))([.!?])\\s+([a-z])",
+   "flags": "",
+   "category": "grammar",
+   "severity": 2,
+   "message": "A new sentence begins with a capital letter."
+  },
+  {
+   "id": "lowercase-day-month",
+   "pattern": "\\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|april|june|july|august|september|october|november|december)\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Days and months take capital letters in English."
+  },
+  {
+   "id": "lowercase-language",
+   "pattern": "\\b(english|french|german|spanish|urdu|hindi|arabic|latin|greek|pakistani|indian|british|american)\\b",
+   "flags": "",
+   "category": "grammar",
+   "severity": 2,
+   "message": "Languages and nationalities take capital letters in English."
+  }
+ ],
+ "insults": {
+  "spelling": [
+   "A spelling slip. The dictionary is weeping quietly.",
+   "That word is wearing its letters in the wrong order.",
+   "Spellcheckers exist. This word escaped all of them.",
+   "One letter out of place and the whole word limps.",
+   "The word is recognisable, which is more than I can say for its spelling.",
+   "A typo in academic dress is still a typo.",
+   "This spelling would make a dictionary close itself.",
+   "Letters were harmed in the making of this word.",
+   "I have seen better spelling on a ransom note.",
+   "The word is close. Close is for horseshoes, not essays.",
+   "Somewhere, a proofreader just felt a disturbance.",
+   "That spelling is an act of violence against the alphabet.",
+   "Write it on the board one hundred times. I will wait.",
+   "Even the autocorrect gave up on this one.",
+   "This word has been assembled from spare parts.",
+   "If spelling were surgery, this patient would be in trouble.",
+   "The letters are all present. Their arrangement is a crime scene.",
+   "I award this spelling no marks and one raised eyebrow."
+  ],
+  "grammar": [
+   "The grammar here has taken a small holiday.",
+   "Subject and verb have clearly never been introduced.",
+   "That construction would collapse under its own weight.",
+   "The sentence is standing, but only just.",
+   "Grammar is not a garnish. This sentence skipped it.",
+   "A tense error. Time itself is confused.",
+   "The verb has wandered off and left the subject alone.",
+   "This clause is held together by optimism.",
+   "I have read railway timetables with sounder structure.",
+   "The agreement here is between nobody and nothing.",
+   "That sentence needs a verb the way a roof needs beams.",
+   "Syntax has left the building.",
+   "This is not a sentence. It is a rumour of one.",
+   "The grammar police have been notified. They are bringing cones.",
+   "Every rule broken here was broken with confidence. Admirable. Wrong, but admirable.",
+   "If clauses were bricks, this wall would be condemned.",
+   "The sentence ends, which is the kindest thing I can say about it.",
+   "I would diagram this sentence, but the chalk refuses."
+  ],
+  "academic": [
+   "Too chatty for academic prose. The seminar room is not a cafe.",
+   "That phrasing belongs in a text message, not a thesis.",
+   "Academic writing wears a tie. This sentence wore sandals.",
+   "Informal. The examiner has noticed. So have I.",
+   "A contraction in formal prose. Bold. Incorrect, but bold.",
+   "The register has slipped. Pick it up.",
+   "This reads like conversation wearing a gown.",
+   "Scholarship demands distance. This sentence is hugging the reader.",
+   "Vague claims need citations, not confidence.",
+   "That is an opinion in a lab coat. Where is the evidence?",
+   "The first person has wandered into the essay again.",
+   "Formal writing, please. The pub is that way.",
+   "This sentence would not survive peer review. Or a staffroom.",
+   "Academic style is not a suggestion. It is the dress code.",
+   "Hedging twice is not caution. It is fog.",
+   "Cite it or cut it. Those are the options.",
+   "The examiner is not your friend. Write like it.",
+   "This belongs in a diary, and even the diary is judging."
+  ],
+  "style": [
+   "Wordy. The sentence is carrying luggage it never opens.",
+   "That phrase has been used so often it has worn smooth.",
+   "Cut the padding. The point is suffocating.",
+   "A cliche. The sentence arrived pre-owned.",
+   "Three words where one would march.",
+   "The intensifier is doing no work and drawing a salary.",
+   "Redundant. The same meaning, twice, at full price.",
+   "This sentence takes the scenic route to a short point.",
+   "Nominalisation: a verb buried alive inside a noun.",
+   "The prose is upholstered. Strip it back to the frame.",
+   "Every extra word is a small tax on the reader.",
+   "That construction creaks. Oil it or replace it.",
+   "Strunk and White are spinning. Omit needless words.",
+   "The sentence is a corridor with no doors.",
+   "Elegance is economy. This is a spending spree.",
+   "I counted the words. Half of them were decoration.",
+   "A phrase this tired should be retired with a small pension.",
+   "The point is in there somewhere, under the furniture."
+  ]
+ },
+ "verdicts": [
+  {
+   "minScore": 90,
+   "lines": [
+    "Acceptable. I searched for faults and found only crumbs. Do not let it go to your head.",
+    "Clean prose. I am almost disappointed. Almost.",
+    "This would survive an examiner. High praise, from me.",
+    "Nearly faultless. I shall pretend I am not impressed."
+   ]
+  },
+  {
+   "minScore": 75,
+   "lines": [
+    "Decent work with visible seams. Fix the flagged lines and it may pass.",
+    "The bones are good. The surface needs a stern polish.",
+    "Readable, mostly correct, occasionally careless. Tighten it.",
+    "A pass, but the margins are full of my handwriting."
+   ]
+  },
+  {
+   "minScore": 60,
+   "lines": [
+    "Mediocre. The errors are not fatal, but they are numerous and smug.",
+    "This draft has potential and a long list of offences.",
+    "Halfway to respectable. The other half is flagged below.",
+    "The examiner would sigh audibly. Fix the list and resubmit to yourself."
+   ]
+  },
+  {
+   "minScore": 40,
+   "lines": [
+    "Poor. The rules were treated as rumours.",
+    "This needs revision the way a roof needs tiles in the rain.",
+    "Errors in formation. They march in rows below.",
+    "I have marked gentler battlefields."
+   ]
+  },
+  {
+   "minScore": 0,
+   "lines": [
+    "A catastrophe in paragraph form. Start with the flagged lines and work down.",
+    "The grammar has fled. The style is missing. Send a search party.",
+    "I need a moment. And a red pen with a full tank.",
+    "This is not a draft. It is evidence."
+   ]
+  }
+ ],
+ "idleLines": [
+  "The Grinch is watching. Type something worth marking.",
+  "Paste your prose. I have sharpened the red pen.",
+  "Ready to be disappointed.",
+  "Empty box, clean conscience. It will not last.",
+  "Bring me an essay. Bring me a paragraph. Bring me a sentence with a flaw.",
+  "I have marked ten thousand essays. Yours will not scare me.",
+  "The rules are loaded. The comments are worse.",
+  "Write. I shall wait here, judging silently."
+ ],
+ "praiseLines": [
+  "Clean. I checked twice, hoping to find something.",
+  "No errors found. I am furious, which for you is excellent news.",
+  "Faultless. Do not frame this moment; just repeat it.",
+  "The red pen rests. A rare and suspicious silence.",
+  "Correct, formal, economical. Who taught you? Thank them.",
+  "I searched for a contraction. There was none. Well done.",
+  "This paragraph may proceed to the examiner unescorted.",
+  "Grudging respect. The highest denomination I issue."
+ ],
+ "checkingLines": {
+  "spelling": [
+   "Sniffing for spelling errors...",
+   "Reading every word twice. The typos hate that.",
+   "Checking letters against the dictionary. The dictionary is winning.",
+   "Hunting misspellings in the undergrowth...",
+   "Each word will present its papers.",
+   "Scanning for letters in the wrong order...",
+   "The dictionary and I are conferring.",
+   "Typos cannot hide. I have tried. They cannot.",
+   "Inspecting the spelling, letter by suspicious letter."
+  ],
+  "grammar": [
+   "Interrogating subjects and their verbs...",
+   "Checking agreement. Some of these verbs are lying.",
+   "Tense inspection in progress. Time will be respected.",
+   "Hunting comma splices in the wild...",
+   "Every clause will account for itself.",
+   "Articles: a, an, the. Small words, large consequences.",
+   "Prepositions under review. Several look nervous.",
+   "Testing each sentence for structural integrity...",
+   "Pronouns, present yourselves for inspection."
+  ],
+  "academic": [
+   "Sniffing for contractions...",
+   "Hunting first person pronouns...",
+   "Checking the register. Sandals will be confiscated.",
+   "Looking for opinions dressed as facts...",
+   "Counting vague claims. Citations, please.",
+   "Passive verbs: assemble for questioning.",
+   "Scanning for chatty phrasing in formal dress...",
+   "Hedging levels being measured. Fog is not caution.",
+   "Examining the tone. The seminar room demands distance."
+  ],
+  "style": [
+   "Weighing every word. The padding will be found.",
+   "Hunting cliches. They travel in packs.",
+   "Counting needless words. Strunk and White send regards.",
+   "Checking for redundancy. Twice is once too many.",
+   "Intensifiers under scrutiny. Very suspicious.",
+   "Nominalisations: verbs buried in nouns will be exhumed.",
+   "Measuring sentence length. Corridors need doors.",
+   "Looking for phrases that arrived pre-owned...",
+   "Economy inspection. Every word must earn its place."
+  ],
+  "deep": [
+   "Consulting LanguageTool for the deep grammar. Even I delegate.",
+   "The deep check is running. Patience is a virtue I lack.",
+   "LanguageTool is reading now. Two critics, one text.",
+   "Waiting on the deep grammar engine. It types slower than I judge.",
+   "Deep check in progress. The remaining errors are hiding well.",
+   "Sending the text to LanguageTool. It returns with opinions.",
+   "The machinery hums. My eyebrow remains raised.",
+   "Almost there. The deep check takes its time, unlike my temper.",
+   "LanguageTool deliberates. I have already decided, but procedure is procedure."
+  ],
+  "done": [
+   "Marking complete. The verdict is below. Brace yourself.",
+   "Done. The red pen has spoken.",
+   "Inspection finished. Count the damage below.",
+   "The Grinch has read it all. Twice.",
+   "Complete. Every flagged line earned its flag.",
+   "Marking over. Revision begins now, presumably.",
+   "Finished. I found what I found. Fix it.",
+   "The audit is done. The evidence is listed below.",
+   "Done. Even I must stop somewhere. The errors did not."
+  ]
+ },
+ "typingLines": [
+  "Typing. Bold of you.",
+  "I see words forming. Some of them correctly.",
+  "Keep going. The marking comes after.",
+  "Every keystroke is evidence.",
+  "Drafting in public. Brave.",
+  "The red pen is warming up."
+ ]
+}

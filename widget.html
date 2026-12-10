@@ -1,0 +1,198 @@
+<!-- The Academic Grinch: page introduction and launch card for Blogger.
+     The engine, styles, rules and character live in the GitHub repo and load
+     lazily from jsDelivr when the launch card approaches the screen, so the
+     page stays light and launching feels instant. The checker itself opens
+     full screen within the browser.
+     To pin a release, change GRINCH_VERSION below from main to a tag or commit. -->
+<style>
+#grinch-intro,#grinch-launch-card{max-width:980px;margin:0 auto;color:#33404d;
+  font-family:Georgia,"Times New Roman",serif}
+#grinch-intro .grinch-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;
+  color:#9a5b13;font-family:Verdana,Geneva,sans-serif;font-weight:700}
+#grinch-intro h2{margin:4px 0 2px;font-size:34px;line-height:1.1;color:#263238}
+#grinch-intro .grinch-subtitle{margin:0 0 12px;font-size:18px;color:#7a3b2e;font-style:italic}
+#grinch-intro p{line-height:1.6;margin:0 0 12px;max-width:68ch}
+#grinch-intro ul{line-height:1.6;margin:0 0 16px;padding-left:22px;max-width:68ch}
+#grinch-launch-card{box-sizing:border-box;text-align:center;margin-bottom:18px;
+  background:linear-gradient(180deg,#fffdf6,#f8f3e6);border:1px solid #dcd0b8;
+  border-radius:16px;padding:26px 22px 28px;box-shadow:0 10px 34px rgba(94,72,40,.14)}
+#grinch-launch-card .grinch-launch-char{width:178px;margin:0 auto;min-height:120px}
+#grinch-launch-card .grinch-launch-char svg{width:100%;height:auto;display:block}
+#grinch-launch-card h3{margin:8px 0 4px;font-size:24px;color:#263238}
+#grinch-launch-card .grinch-launch-note{margin:0 auto 16px;max-width:52ch;line-height:1.55;color:#5d6b78}
+#grinch-launch-btn{font-family:Verdana,Geneva,sans-serif;font-size:16px;font-weight:700;
+  cursor:pointer;border:1px solid #9a5b13;border-radius:999px;padding:14px 28px;
+  background:#9a5b13;color:#fffdf6;box-shadow:0 6px 18px rgba(154,91,19,.35);
+  transition:transform .15s ease,background .15s ease}
+#grinch-launch-btn:hover{background:#7a3b2e;transform:translateY(-2px)}
+#grinch-launch-btn svg{vertical-align:-3px;margin-right:8px}
+#grinch-launch-card .grinch-launch-small{margin:12px 0 0;font-size:13px;color:#5d6b78;
+  font-family:Verdana,Geneva,sans-serif}
+#grinch-launch-card .grinch-bubble{display:none}
+#grinch-launch-status{margin:10px 0 0;font-size:13.5px;color:#7a3b2e;min-height:18px}
+@media (max-width:760px){
+  #grinch-intro h2{font-size:27px}
+  #grinch-launch-card .grinch-launch-char{width:132px}
+  #grinch-launch-btn{font-size:15px;padding:13px 20px}
+}
+</style>
+
+<div id="grinch-intro">
+  <div class="grinch-kicker">Grammar, style, academic rules</div>
+  <h2>The Academic Grinch</h2>
+  <p class="grinch-subtitle">Angry Academic Language Trainer</p>
+  <p>Every essay has a marker. Most markers are polite, pressed for time, and willing to let a
+  comma splice live. The Academic Grinch is none of those things. He is a free academic grammar
+  checker with a red pen, a short temper, and an exact knowledge of the rules your tutor keeps
+  circling in the margin.</p>
+  <p>Paste an essay, a paragraph or a single suspicious sentence, and he checks it in front of
+  you, stage by stage: spelling, grammar, academic register and style. Each error is explained
+  properly, with the rule and the fix, and commented on in a manner your tutor is too polite to
+  use. The anger is the entertainment; the teaching underneath it is serious.</p>
+  <ul>
+    <li><strong>Built for academic writing:</strong> contractions, first and second person,
+    informal words, vague claims, weak intensifiers and wordiness are hunted down alongside
+    ordinary grammar traps. Made for students, lecturers, and CSS, PPSC, UGC NET and IELTS
+    candidates who write under examination conditions.</li>
+    <li><strong>Word document marking:</strong> upload a .docx and download it back with every
+    error highlighted and a Word comment explaining it, Turnitin style but for language.</li>
+    <li><strong>Private by design:</strong> the rule checks and spelling dictionary run in your
+    browser, and uploaded documents never leave your device. Only the optional LanguageTool
+    deep check sends text out, and one unticked box turns it off.</li>
+    <li><strong>British or American English,</strong> a Grinch level slider from Mildly annoyed
+    to Furious, a score with a verdict, and lesson links back to the Grammar Lab.</li>
+  </ul>
+  <p>Free, with no word limit and no sign up. Launch him below, if your prose can take it.</p>
+</div>
+
+<div id="grinch-launch-card" class="grinch-scope">
+  <div class="grinch-char-wrap grinch-launch-char" data-state="idle">
+    <div class="grinch-bubble" role="status"></div>
+    <div class="grinch-char-art" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" role="img" aria-label="The Academic Grinch">
+        <ellipse cx="100" cy="228" rx="48" ry="9" fill="#2e2620" opacity="0.18"/>
+        <path d="M56 104 Q100 88 144 104 L150 184 Q100 196 50 184 Z" fill="#7a5c3e"/>
+        <path d="M100 108 L78 98 L78 120 Z" fill="#b3261e"/><path d="M100 108 L122 98 L122 120 Z" fill="#b3261e"/>
+        <ellipse cx="100" cy="68" rx="44" ry="42" fill="#f4c79b"/>
+        <path d="M56 62 Q44 30 66 34 Q58 14 80 24 Q84 4 100 18 Q114 2 120 22 Q142 12 134 34 Q156 30 144 62 Q138 40 122 38 Q100 30 78 38 Q62 42 56 62 Z" fill="#b9bec4"/>
+        <path d="M62 58 L90 66" stroke="#6e6252" stroke-width="7" stroke-linecap="round"/>
+        <path d="M138 58 L110 66" stroke="#6e6252" stroke-width="7" stroke-linecap="round"/>
+        <g fill="none" stroke="#37474f" stroke-width="3.5"><circle cx="78" cy="76" r="17"/><circle cx="122" cy="76" r="17"/></g>
+        <circle cx="78" cy="78" r="4.5" fill="#263238"/><circle cx="122" cy="78" r="4.5" fill="#263238"/>
+        <path d="M86 116 Q100 108 114 116" fill="none" stroke="#7a3b2e" stroke-width="4" stroke-linecap="round"/>
+        <path d="M148 166 L176 118 L186 124 L162 172 Z" fill="#b3261e"/>
+      </svg>
+    </div>
+  </div>
+  <h3>He is awake, and already disappointed.</h3>
+  <p class="grinch-launch-note">The checker opens full screen within your browser, professor
+  included. Close it whenever you like; your text and his marking will still be there when you
+  return.</p>
+  <button type="button" id="grinch-launch-btn"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 L6.5 13.5 L17.8 2.2 a2.1 2.1 0 0 1 3 3 L9.5 16.5 Z" fill="#fffdf6"/><path d="M14.5 5.5 l3 3" stroke="#9a5b13" stroke-width="1.8"/></svg><span id="grinch-launch-btn-text">Launch Angry Academic Grinch</span></button>
+  <p class="grinch-launch-small">Free &middot; No sign up &middot; No word limit</p>
+  <p id="grinch-launch-status" role="status"></p>
+  <noscript><p>The Academic Grinch needs JavaScript to mark your writing. Please enable it, or
+  read the Grammar Lab lessons on this site instead.</p></noscript>
+</div>
+
+<div id="grinch-app" class="grinch-scope grinch-app-closed"></div>
+
+<details class="ac">
+  <summary>What does The Academic Grinch check?</summary>
+  <p>Spelling with a British or American dictionary, grammar traps such as subject and verb
+  agreement and wrong prepositions, academic register (contractions, first and second person,
+  informal words, vague claims), and style faults such as wordiness, weak intensifiers and
+  overlong sentences. An optional LanguageTool deep check adds a second grammar pass.</p>
+</details>
+<details class="ac">
+  <summary>Can it mark a Word document?</summary>
+  <p>Yes. Upload a .docx and download it back with each error highlighted and a Word comment
+  explaining the rule, Turnitin style but for language. The file never leaves your browser: it is
+  opened, marked and rebuilt on your own device.</p>
+</details>
+<details class="ac">
+  <summary>Is my writing private?</summary>
+  <p>The rule checks and spelling dictionary run in your browser, and uploaded documents stay on
+  your device. Only the optional LanguageTool deep check sends text to languagetool.org, and you
+  can untick it for a fully offline check.</p>
+</details>
+<details class="ac">
+  <summary>British or American English?</summary>
+  <p>British by default, with an American toggle. The spelling dictionary and the deep check
+  follow your choice.</p>
+</details>
+<details class="ac">
+  <summary>Is it free?</summary>
+  <p>Yes, with no word limit and no sign up. The rules are free to reuse with attribution to
+  Mason Carter | Author.</p>
+</details>
+
+<p class="grinch-credit" id="grinch-credit" style="font-size:12.5px;color:#5d6b78;text-align:center">
+Grinch rules by <a href="https://www.authormasoncarter.com">Mason Carter | Author</a></p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"The Academic Grinch","applicationCategory":"EducationalApplication","operatingSystem":"Web","url":"https://www.authormasoncarter.com/p/the-academic-grinch-angry-academic.html","description":"Free academic grammar checker: spelling, grammar, academic register and style, with Word document marking and angry comments.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Mason Carter","url":"https://www.authormasoncarter.com"}}
+</script>
+<script>
+(function () {
+  var GRINCH_VERSION = "main";
+  window.GRINCH_VERSION = GRINCH_VERSION;
+  var BASE = "https://cdn.jsdelivr.net/gh/Mushahid7734/academic-grinch@" + GRINCH_VERSION + "/";
+  var card = document.getElementById("grinch-launch-card");
+  var btn = document.getElementById("grinch-launch-btn");
+  var btnText = document.getElementById("grinch-launch-btn-text");
+  var status = document.getElementById("grinch-launch-status");
+  if (!card || !btn) return;
+  var started = false;
+
+  window.__grinchSetLaunchLoading = function (loading) {
+    btn.classList.toggle("grinch-launch-loading", !!loading);
+    btn.disabled = !!loading;
+    btnText.textContent = loading ? "Waking the Grinch..." : "Launch Angry Academic Grinch";
+  };
+
+  function load() {
+    if (started) return;
+    started = true;
+    var css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = BASE + "grinch.css";
+    document.head.appendChild(css);
+    var js = document.createElement("script");
+    js.src = BASE + "grinch.js";
+    js.async = true;
+    js.onerror = function () {
+      started = false;
+      window.__grinchLaunchQueued = false;
+      window.__grinchSetLaunchLoading(false);
+      status.textContent = "The Grinch could not be loaded. Check your connection and try again.";
+    };
+    document.body.appendChild(js);
+  }
+
+  btn.addEventListener("click", function () {
+    status.textContent = "";
+    if (window.GrinchApp && window.GrinchApp.isReady()) {
+      window.GrinchApp.launch();
+      return;
+    }
+    /* Assets not ready yet: queue the launch, show it on the button, and
+       grinch.js opens the checker the moment it has initialised. */
+    window.__grinchLaunchQueued = true;
+    window.__grinchSetLaunchLoading(true);
+    load();
+  });
+
+  /* Warm the assets as the card approaches the screen so launch is instant.
+     The heavy spelling dictionary and JSZip still load only when needed. */
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { observer.disconnect(); load(); }
+    }, { rootMargin: "400px" });
+    observer.observe(card);
+  } else {
+    load();
+  }
+  card.addEventListener("pointerdown", load, { once: true });
+})();
+</script>

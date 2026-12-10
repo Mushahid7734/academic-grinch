@@ -1,0 +1,275 @@
+/* The Academic Grinch styles. Scoped under #grinch-app and .grinch-scope
+   (the launch card shares the character styles).
+   Rules by Mason Carter | Author (authormasoncarter.com). */
+#grinch-app{
+  --paper:#f8f3e6; --paper2:#fffdf6; --ink:#33404d; --ink-soft:#5d6b78;
+  --accent:#9a5b13; --accent-dark:#7a3b2e; --line:#dcd0b8;
+  --spelling:#7a4e86; --grammar:#b3261e; --academic:#9a5b13; --style:#2f6f5e;
+  position:relative; box-sizing:border-box; max-width:980px; margin:0 auto;
+  background:linear-gradient(180deg,var(--paper2),var(--paper));
+  border:1px solid var(--line); border-radius:16px; padding:22px 22px 26px;
+  color:var(--ink); font-family:Georgia,"Times New Roman",serif;
+  box-shadow:0 10px 34px rgba(94,72,40,.14); overflow:hidden;
+}
+#grinch-app *,#grinch-app *::before,#grinch-app *::after{box-sizing:border-box}
+#grinch-app:fullscreen{overflow:auto;border-radius:0;max-width:none;background:var(--paper)}
+#grinch-app .grinch-head{display:flex;gap:16px;align-items:center;padding-right:170px;min-height:118px}
+#grinch-app .grinch-kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--accent);font-family:Verdana,Geneva,sans-serif;font-weight:700}
+#grinch-app h2{margin:4px 0 2px;font-size:34px;line-height:1.1;color:#263238}
+#grinch-app .grinch-subtitle{margin:0;font-size:18px;color:var(--accent-dark);font-style:italic}
+#grinch-app .grinch-intro{margin:10px 0 0;max-width:62ch;line-height:1.55}
+#grinch-app .grinch-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 10px;font-family:Verdana,Geneva,sans-serif}
+#grinch-app button,#grinch-app .grinch-upload-label{
+  font-family:Verdana,Geneva,sans-serif;font-size:13px;font-weight:700;cursor:pointer;
+  border:1px solid var(--accent);border-radius:999px;padding:8px 14px;
+  background:var(--accent);color:#fffdf6;transition:transform .15s ease,background .15s ease;
+}
+#grinch-app button:hover,#grinch-app .grinch-upload-label:hover{background:var(--accent-dark);transform:translateY(-1px)}
+#grinch-app button.grinch-ghost{background:transparent;color:var(--accent-dark)}
+#grinch-app button.grinch-ghost:hover{background:#f1e7cf}
+#grinch-app button:disabled{opacity:.45;cursor:not-allowed;transform:none}
+#grinch-app .grinch-controls{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;
+  border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(255,253,246,.7);
+  font-family:Verdana,Geneva,sans-serif;font-size:13px}
+#grinch-app .grinch-controls fieldset{border:0;margin:0;padding:0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#grinch-app .grinch-controls legend{font-weight:700;color:var(--accent-dark);float:left;margin-right:8px}
+#grinch-app .grinch-controls label{display:inline-flex;gap:5px;align-items:center;cursor:pointer}
+#grinch-app .grinch-controls select{font:inherit;padding:4px 6px;border-radius:8px;border:1px solid var(--line);background:#fff}
+#grinch-app .grinch-strictness{display:inline-flex;gap:8px;align-items:center}
+#grinch-app .grinch-strictness output{font-weight:700;color:var(--accent-dark);min-width:104px}
+#grinch-app .grinch-status{display:flex;gap:10px;align-items:center;margin:14px 2px 8px;min-height:26px;
+  font-family:Verdana,Geneva,sans-serif;font-size:14px;color:var(--accent-dark)}
+#grinch-app .grinch-dots{display:inline-flex;gap:5px}
+#grinch-app .grinch-dot{width:9px;height:9px;border-radius:50%;background:#d8c9a6;transition:background .2s ease,transform .2s ease}
+#grinch-app .grinch-dot.grinch-dot-on{background:var(--accent);transform:scale(1.25)}
+#grinch-app .grinch-dot.grinch-dot-done{background:var(--style)}
+#grinch-app .grinch-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;align-items:start}
+#grinch-app textarea{width:100%;min-height:340px;resize:vertical;border:1px solid var(--line);border-radius:12px;
+  padding:14px;font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.6;color:var(--ink);
+  background:#fffef9;box-shadow:inset 0 2px 8px rgba(94,72,40,.08)}
+#grinch-app textarea:focus{outline:3px solid rgba(154,91,19,.35);border-color:var(--accent)}
+#grinch-app .grinch-stats{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;font-family:Verdana,Geneva,sans-serif;font-size:12.5px}
+#grinch-app .grinch-stat{border:1px solid var(--line);background:#fffdf6;border-radius:999px;padding:5px 10px}
+#grinch-app .grinch-stat b{color:var(--accent-dark)}
+#grinch-app .grinch-score{font-size:15px}
+#grinch-app .grinch-verdict{font-style:italic;font-size:17px;line-height:1.5;margin:8px 2px;color:#263238}
+#grinch-app .grinch-issues{display:flex;flex-direction:column;gap:10px;max-height:560px;overflow:auto;padding-right:4px}
+#grinch-app .grinch-group-title{font-family:Verdana,Geneva,sans-serif;font-size:13px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.08em;margin:8px 0 0}
+#grinch-app .grinch-issue{border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:10px;
+  background:#fffef9;padding:10px 12px;cursor:pointer;transition:box-shadow .2s ease,transform .2s ease}
+#grinch-app .grinch-issue:hover{box-shadow:0 4px 14px rgba(94,72,40,.16)}
+#grinch-app .grinch-issue.grinch-pulse{animation:grinchPulse 1s ease 2}
+#grinch-app .grinch-issue[data-category="spelling"]{border-left-color:var(--spelling)}
+#grinch-app .grinch-issue[data-category="grammar"]{border-left-color:var(--grammar)}
+#grinch-app .grinch-issue[data-category="academic"]{border-left-color:var(--academic)}
+#grinch-app .grinch-issue[data-category="style"]{border-left-color:var(--style)}
+#grinch-app .grinch-issue-text{font-weight:700;color:#263238;word-break:break-word}
+#grinch-app .grinch-issue-sev{float:right;font-family:Verdana,Geneva,sans-serif;font-size:11px;color:#fff;
+  border-radius:999px;padding:2px 8px;background:var(--ink-soft)}
+#grinch-app .grinch-issue-sev-3{background:var(--grammar)}
+#grinch-app .grinch-issue-sev-2{background:var(--academic)}
+#grinch-app .grinch-issue-sev-1{background:var(--style)}
+#grinch-app .grinch-insult{font-style:italic;color:var(--accent-dark);margin:6px 0 4px;line-height:1.45}
+#grinch-app .grinch-message{margin:4px 0;line-height:1.5;font-size:15px}
+#grinch-app .grinch-issue-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
+#grinch-app .grinch-issue-actions button{padding:5px 11px;font-size:12px}
+#grinch-app .grinch-lesson{font-family:Verdana,Geneva,sans-serif;font-size:12.5px;font-weight:700;color:var(--accent)}
+#grinch-app .grinch-empty{border:1px dashed var(--line);border-radius:12px;padding:18px;text-align:center;
+  color:var(--ink-soft);font-style:italic;background:rgba(255,253,246,.6)}
+#grinch-app .grinch-notice{font-family:Verdana,Geneva,sans-serif;font-size:12.5px;color:var(--accent-dark);
+  background:#f7ecd2;border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:10px 0}
+#grinch-app .grinch-privacy{font-size:13.5px;color:var(--ink-soft);line-height:1.55;margin:14px 2px 0}
+#grinch-app .grinch-docx{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;
+  background:rgba(255,253,246,.7);font-family:Verdana,Geneva,sans-serif;font-size:13.5px;line-height:1.55}
+#grinch-app .grinch-docx h3{margin:0 0 6px;font-family:Georgia,serif;color:#263238;font-size:19px}
+#grinch-app .grinch-credit{font-size:12.5px;color:var(--ink-soft);text-align:center;margin:16px 0 0;font-family:Verdana,Geneva,sans-serif}
+#grinch-app .grinch-credit a{color:var(--accent);font-weight:700}
+#grinch-app .grinch-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---- the character ---- */
+.grinch-scope .grinch-char-wrap{
+  --gc-x:0px; --gc-y:0px; --gc-head-x:0px; --gc-body-x:0px; --gc-tilt:0deg;
+  position:absolute; top:8px; right:14px; width:150px; z-index:5; pointer-events:none;
+  transform:translate(var(--gc-x),var(--gc-y)) rotate(var(--gc-tilt));
+  transition:transform .9s cubic-bezier(.45,.05,.35,1);
+  filter:drop-shadow(0 10px 14px rgba(46,38,32,.22));
+}
+.grinch-scope .grinch-char-wrap svg{width:100%;height:auto;display:block;overflow:visible}
+.grinch-scope .grinch-bubble{
+  display:block; position:absolute; right:118px; top:6px; width:210px; pointer-events:none;
+  background:#fffef9;border:1.5px solid var(--accent);border-radius:14px;padding:9px 12px;
+  font-size:14.5px;line-height:1.4;font-style:italic;color:#263238;
+  box-shadow:0 6px 18px rgba(94,72,40,.18);opacity:0;transform:translateY(4px) scale(.96);
+  transition:opacity .25s ease,transform .25s ease;
+}
+.grinch-scope .grinch-bubble::after{content:"";position:absolute;right:-9px;top:34px;width:14px;height:14px;
+  background:#fffef9;border-right:1.5px solid var(--accent);border-top:1.5px solid var(--accent);
+  transform:rotate(45deg)}
+.grinch-scope .grinch-bubble.grinch-bubble-on{opacity:1;transform:translateY(0) scale(1)}
+.grinch-scope .grinch-char-toggle{position:absolute;top:8px;right:8px;z-index:6;pointer-events:auto;
+  padding:4px 9px;font-size:11px}
+#grinch-app.grinch-char-hidden .grinch-char-wrap{display:none}
+#grinch-app.grinch-char-hidden .grinch-head{padding-right:0}
+
+.grinch-scope .gc-root,.grinch-scope .gc-head,.grinch-scope .gc-arm,.grinch-scope .gc-leg,
+.grinch-scope .gc-brow,.grinch-scope .gc-eye,.grinch-scope .gc-steam,.grinch-scope .gc-thumb,
+.grinch-scope .gc-shadow,.grinch-scope .gc-pen{transform-box:fill-box}
+.grinch-scope .gc-parallax-head{transform:translateX(var(--gc-head-x));transition:transform .35s ease}
+.grinch-scope .gc-parallax-body{transform:translateX(var(--gc-body-x));transition:transform .35s ease}
+.grinch-scope .gc-head{transform-origin:50% 92%}
+.grinch-scope .gc-arm-l{transform-origin:82% 8%}
+.grinch-scope .gc-arm-r{transform-origin:18% 8%}
+.grinch-scope .gc-leg{transform-origin:50% 4%}
+.grinch-scope .gc-brow{transform-origin:50% 50%}
+.grinch-scope .gc-eye{transform-origin:50% 50%}
+.grinch-scope .gc-thumb{transform-origin:50% 88%}
+.grinch-scope .gc-shadow{transform-origin:50% 50%}
+.grinch-scope .gc-root{transform-origin:50% 96%}
+
+/* idle: breathing, blinking, pen tap, brow raise */
+.grinch-scope .grinch-char-wrap[data-state="idle"] .gc-root{animation:grinchBreathe 3.4s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="idle"] .gc-shadow{animation:grinchShadow 3.4s ease-in-out infinite}
+.grinch-scope .gc-eye{animation:grinchBlink 4.6s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="idle"] .gc-arm-r{animation:grinchPenTap 2.2s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="idle"] .gc-brow-l{animation:grinchBrowRaise 7s ease-in-out infinite}
+/* walking */
+.grinch-scope .grinch-char-wrap[data-state="walking"] .gc-root{animation:grinchBob .42s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="walking"] .gc-shadow{animation:grinchShadowWalk .42s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="walking"] .gc-leg-l{animation:grinchLegSwing .42s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="walking"] .gc-leg-r{animation:grinchLegSwing .42s ease-in-out infinite reverse}
+.grinch-scope .grinch-char-wrap[data-state="walking"] .gc-arm-l{animation:grinchArmSwing .42s ease-in-out infinite reverse}
+.grinch-scope .grinch-char-wrap[data-state="walking"] .gc-arm-r{animation:grinchArmSwing .42s ease-in-out infinite}
+/* typing: head tilt, pen poised */
+.grinch-scope .grinch-char-wrap[data-state="typing"] .gc-head{animation:grinchHeadTilt 1.6s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="typing"] .gc-arm-r{transform:rotate(-16deg)}
+.grinch-scope .grinch-char-wrap[data-state="typing"] .gc-brow-l,
+.grinch-scope .grinch-char-wrap[data-state="typing"] .gc-brow-r{transform:translateY(2px)}
+/* checking: purposeful walk, pen points at stage indicator */
+.grinch-scope .grinch-char-wrap[data-state="checking"] .gc-root{animation:grinchBob .34s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="checking"] .gc-shadow{animation:grinchShadowWalk .34s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="checking"] .gc-leg-l{animation:grinchLegSwing .34s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="checking"] .gc-leg-r{animation:grinchLegSwing .34s ease-in-out infinite reverse}
+.grinch-scope .grinch-char-wrap[data-state="checking"] .gc-arm-r{animation:grinchPointPen .8s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="checking"] .gc-head{animation:grinchHeadScan 1.2s ease-in-out infinite}
+/* angry: redden, brows slam, steam, shake, squash */
+.grinch-scope .grinch-char-wrap[data-state="angry"] .gc-root{animation:grinchShake .32s ease-in-out 6}
+.grinch-scope .grinch-char-wrap[data-state="angry"] .gc-brow-l{transform:translateY(5px) rotate(7deg)}
+.grinch-scope .grinch-char-wrap[data-state="angry"] .gc-brow-r{transform:translateY(5px) rotate(-7deg)}
+.grinch-scope .grinch-char-wrap[data-state="angry"] .gc-cheek{opacity:1;transition:opacity .3s ease}
+.grinch-scope .grinch-char-wrap[data-state="angry"] .gc-steam{animation:grinchSteam 1.1s ease-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="angry"] .gc-arm-r{animation:grinchFistShake .28s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="angry"] .gc-mouth{transform:translateY(2px)}
+/* pleased: thumbs up, squash jump */
+.grinch-scope .grinch-char-wrap[data-state="pleased"] .gc-root{animation:grinchJump .62s ease-in-out 3}
+.grinch-scope .grinch-char-wrap[data-state="pleased"] .gc-shadow{animation:grinchShadowJump .62s ease-in-out 3}
+.grinch-scope .grinch-char-wrap[data-state="pleased"] .gc-thumb{opacity:1;animation:grinchThumbPop .62s ease-in-out 3}
+.grinch-scope .grinch-char-wrap[data-state="pleased"] .gc-arm-l{transform:rotate(24deg)}
+.grinch-scope .grinch-char-wrap[data-state="pleased"] .gc-brow-l,
+.grinch-scope .grinch-char-wrap[data-state="pleased"] .gc-brow-r{transform:translateY(-3px)}
+.grinch-scope .grinch-char-wrap[data-state="pleased"] .gc-mouth{transform:translateY(-2px) scaleY(-.6)}
+/* pointing at an issue */
+.grinch-scope .grinch-char-wrap[data-state="pointing"] .gc-arm-r{animation:grinchPointPen .7s ease-in-out infinite}
+.grinch-scope .grinch-char-wrap[data-state="pointing"] .gc-head{transform:rotate(4deg)}
+.grinch-scope .grinch-char-wrap[data-state="pointing"] .gc-brow-l{transform:translateY(3px) rotate(5deg)}
+.grinch-scope .grinch-char-wrap[data-state="pointing"] .gc-brow-r{transform:translateY(3px) rotate(-5deg)}
+
+.grinch-scope.grinch-paused .grinch-char-wrap *,
+.grinch-scope.grinch-paused .grinch-issue{animation-play-state:paused !important}
+.grinch-scope.grinch-reduced .grinch-char-wrap *,
+.grinch-scope.grinch-reduced .grinch-issue{animation:none !important;transition:none !important}
+@media (prefers-reduced-motion:reduce){
+  .grinch-scope .grinch-char-wrap *,#grinch-app .grinch-issue{animation:none !important;transition:none !important}
+}
+
+@keyframes grinchBreathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.018) translateY(-1.5px)}}
+@keyframes grinchShadow{0%,100%{transform:scaleX(1);opacity:.9}50%{transform:scaleX(.94);opacity:.75}}
+@keyframes grinchBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes grinchPenTap{0%,70%,100%{transform:rotate(0)}78%{transform:rotate(-9deg)}86%{transform:rotate(3deg)}}
+@keyframes grinchBrowRaise{0%,82%,100%{transform:translateY(0)}88%,94%{transform:translateY(-4px)}}
+@keyframes grinchBob{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-5px) scaleY(1.02)}}
+@keyframes grinchShadowWalk{0%,100%{transform:scaleX(1);opacity:.9}50%{transform:scaleX(.82);opacity:.6}}
+@keyframes grinchLegSwing{0%,100%{transform:rotate(17deg)}50%{transform:rotate(-17deg)}}
+@keyframes grinchArmSwing{0%,100%{transform:rotate(11deg)}50%{transform:rotate(-11deg)}}
+@keyframes grinchHeadTilt{0%,100%{transform:rotate(-3.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes grinchHeadScan{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes grinchPointPen{0%,100%{transform:rotate(-26deg)}50%{transform:rotate(-38deg)}}
+@keyframes grinchShake{0%,100%{transform:translateX(0) scaleY(1)}20%{transform:translateX(-3px) scaleY(.97)}40%{transform:translateX(3px) scaleY(1.02)}60%{transform:translateX(-3px) scaleY(.98)}80%{transform:translateX(2px) scaleY(1.01)}}
+@keyframes grinchFistShake{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(-30deg)}}
+@keyframes grinchSteam{0%{opacity:0;transform:translateY(6px) scale(.8)}35%{opacity:.95}100%{opacity:0;transform:translateY(-14px) scale(1.18)}}
+@keyframes grinchJump{0%,100%{transform:translateY(0) scale(1,1)}30%{transform:translateY(2px) scale(1.05,.93)}55%{transform:translateY(-15px) scale(.96,1.06)}78%{transform:translateY(1px) scale(1.04,.95)}}
+@keyframes grinchShadowJump{0%,100%{transform:scaleX(1);opacity:.9}55%{transform:scaleX(.7);opacity:.5}}
+@keyframes grinchThumbPop{0%,100%{transform:scale(1) rotate(0)}45%{transform:scale(1.16) rotate(-6deg)}}
+@keyframes grinchPulse{0%,100%{box-shadow:0 0 0 0 rgba(179,38,30,0)}50%{box-shadow:0 0 0 5px rgba(179,38,30,.35)}}
+
+@media (max-width:760px){
+  #grinch-app{padding:16px 14px 20px}
+  #grinch-app .grinch-head{padding-right:104px;min-height:96px}
+  #grinch-app h2{font-size:27px}
+  #grinch-app .grinch-subtitle{font-size:16px}
+  #grinch-app .grinch-layout{grid-template-columns:1fr}
+  #grinch-app textarea{min-height:230px}
+  #grinch-app .grinch-issues{max-height:none}
+  .grinch-scope .grinch-char-wrap{width:92px;right:8px;top:6px}
+  .grinch-scope .grinch-bubble{right:76px;width:168px;font-size:13.5px}
+}
+
+/* ---- shared scope variables (launch card + app) ---- */
+.grinch-scope{
+  --paper:#f8f3e6; --paper2:#fffdf6; --ink:#33404d; --ink-soft:#5d6b78;
+  --accent:#9a5b13; --accent-dark:#7a3b2e; --line:#dcd0b8;
+  color:var(--ink); font-family:Georgia,"Times New Roman",serif;
+}
+.grinch-scope *, .grinch-scope *::before, .grinch-scope *::after{box-sizing:border-box}
+
+/* ---- launch card ---- */
+#grinch-launch-card{position:relative;max-width:980px;margin:0 auto 18px;overflow:visible}
+#grinch-launch-card .grinch-launch-char{
+  position:relative;top:auto;right:auto;width:178px;margin:0 auto;
+  pointer-events:auto;cursor:pointer;
+}
+#grinch-launch-card .grinch-bubble{right:auto;left:calc(50% + 62px);top:2px;width:205px;z-index:6}
+#grinch-launch-card .grinch-bubble::after{right:auto;left:-9px;transform:rotate(-135deg)}
+#grinch-launch-card .grinch-launch-btn{position:relative}
+#grinch-launch-card .grinch-launch-btn.grinch-launch-loading{opacity:.75;cursor:wait}
+#grinch-launch-card .grinch-launch-btn.grinch-launch-loading::after{
+  content:"";display:inline-block;width:13px;height:13px;margin-left:9px;vertical-align:-2px;
+  border:2.5px solid rgba(255,253,246,.45);border-top-color:#fffdf6;border-radius:50%;
+  animation:grinchSpin .7s linear infinite;
+}
+@keyframes grinchSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){
+  #grinch-launch-card .grinch-launch-btn.grinch-launch-loading::after{animation:none}
+}
+
+/* ---- app open / closed states ---- */
+#grinch-app.grinch-app-closed{display:none}
+#grinch-app.grinch-overlay{
+  position:fixed;inset:0;z-index:99999;max-width:none;margin:0;
+  border-radius:0;border:0;overflow:auto;background:var(--paper);
+}
+#grinch-app:fullscreen .grinch-layout,
+#grinch-app.grinch-overlay .grinch-layout{max-width:1240px;margin:0 auto}
+#grinch-app:fullscreen .grinch-head,
+#grinch-app.grinch-overlay .grinch-head,
+#grinch-app:fullscreen .grinch-toolbar,
+#grinch-app.grinch-overlay .grinch-toolbar,
+#grinch-app:fullscreen .grinch-controls,
+#grinch-app.grinch-overlay .grinch-controls,
+#grinch-app:fullscreen .grinch-status,
+#grinch-app.grinch-overlay .grinch-status,
+#grinch-app:fullscreen .grinch-docx,
+#grinch-app.grinch-overlay .grinch-docx,
+#grinch-app:fullscreen .grinch-privacy,
+#grinch-app.grinch-overlay .grinch-privacy{max-width:1240px;margin-left:auto;margin-right:auto}
+#grinch-app:fullscreen textarea,
+#grinch-app.grinch-overlay textarea{min-height:min(52vh,560px)}
+#grinch-app:fullscreen .grinch-issues,
+#grinch-app.grinch-overlay .grinch-issues{max-height:min(62vh,720px)}
+body.grinch-scroll-lock{overflow:hidden}
+
+@media (max-width:760px){
+  #grinch-launch-card .grinch-launch-char{width:132px}
+  #grinch-launch-card .grinch-bubble{left:calc(50% + 44px);width:158px;font-size:13px}
+  #grinch-app.grinch-overlay{padding:14px 12px 20px}
+}
