@@ -14,7 +14,7 @@
   var GRINCH_BASE = "https://cdn.jsdelivr.net/gh/Mushahid7734/academic-grinch@" + GRINCH_VERSION + "/";
   var RULES_URL = GRINCH_BASE + "rules.json";
   var TYPO_JS_URL = "https://cdn.jsdelivr.net/gh/cfinke/Typo.js@master/typo/typo.js";
-  var TYPO_DICT_BASE = "https://cdn.jsdelivr.net/gh/cfinke/Typo.js@master/dictionaries/";
+  var TYPO_DICT_BASE = "https://cdn.jsdelivr.net/gh/wooorm/dictionaries@main/dictionaries/";
   var JSZIP_URL = "https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js";
   var LANGUAGETOOL_URL = "https://api.languagetool.org/v2/check";
 
@@ -634,7 +634,7 @@
       typoCache: {}, typoLoading: {},
       docx: null,
       launchMode: !!document.getElementById("grinch-launch-card"),
-      open: false, openMode: null,
+      open: false,
       char: { state: "idle", visible: true, hidden: false, reduced: false,
               bubbleTimer: null, walkTimer: null, stateTimer: null, idleSeed: 0 }
     };
@@ -661,7 +661,6 @@
         '<button type="button" class="grinch-demo grinch-ghost">Try a bad paragraph</button>' +
         '<button type="button" class="grinch-copy grinch-ghost">Copy corrected text</button>' +
         '<button type="button" class="grinch-clear grinch-ghost">Clear</button>' +
-        '<button type="button" class="grinch-fullscreen grinch-ghost">Full screen</button>' +
         '<button type="button" class="grinch-close grinch-ghost" hidden>Close</button>' +
       '</div>' +
       '<div class="grinch-controls">' +
@@ -876,8 +875,8 @@
       S.typoLoading[lang] = loadScript(TYPO_JS_URL)
         .then(function () {
           return Promise.all([
-            fetch(TYPO_DICT_BASE + lang + "/" + lang + ".aff").then(function (r) { if (!r.ok) throw new Error("aff"); return r.text(); }),
-            fetch(TYPO_DICT_BASE + lang + "/" + lang + ".dic").then(function (r) { if (!r.ok) throw new Error("dic"); return r.text(); })
+            fetch(TYPO_DICT_BASE + (lang === "en_GB" ? "en-GB" : "en") + "/index.aff").then(function (r) { if (!r.ok) throw new Error("aff"); return r.text(); }),
+            fetch(TYPO_DICT_BASE + (lang === "en_GB" ? "en-GB" : "en") + "/index.dic").then(function (r) { if (!r.ok) throw new Error("dic"); return r.text(); })
           ]);
         })
         .then(function (parts) {
@@ -1182,28 +1181,22 @@
         done();
       }
     });
-    /* Launch and close. Launch opens the checker full screen within the
-       browser; where the Fullscreen API is denied or unavailable (some
-       mobile browsers) a fixed overlay covering the viewport stands in.
-       Closing returns to the page with text and results preserved, and
-       relaunching restores the same session. */
+    /* Launch and close. Launch opens the checker as a fixed overlay
+       covering the browser viewport, inside the browser window only;
+       it never takes over the whole screen. Closing returns to the
+       page with text and results preserved, and relaunching restores
+       the same session. */
     var launchBtn = document.getElementById("grinch-launch-btn");
     var closeBtn = $(".grinch-close");
-    var fullscreenBtn = $(".grinch-fullscreen");
 
     function syncOpenButtons() {
       closeBtn.hidden = !S.open;
-      /* In true full screen, Esc and Close are the exits; the toggle only
-         makes sense in overlay or inline mode. */
-      fullscreenBtn.hidden = S.open && S.openMode === "fullscreen";
-      fullscreenBtn.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
     }
 
-    function openApp(mode) {
+    function openApp() {
       S.open = true;
-      S.openMode = mode;
       app.classList.remove("grinch-app-closed");
-      app.classList.toggle("grinch-overlay", mode === "overlay");
+      app.classList.add("grinch-overlay");
       document.body.classList.add("grinch-scroll-lock");
       if (window.__grinchSetLaunchLoading) window.__grinchSetLaunchLoading(false);
       syncOpenButtons();
@@ -1216,33 +1209,16 @@
     function closeApp() {
       if (!S.open) return;
       S.open = false;
-      S.openMode = null;
       app.classList.remove("grinch-overlay");
       app.classList.add("grinch-app-closed");
       document.body.classList.remove("grinch-scroll-lock");
       syncOpenButtons();
-      if (document.fullscreenElement) document.exitFullscreen();
       if (launchBtn) launchBtn.focus();
     }
 
     function launchApp() {
       if (S.open) return true;
-      if (app.requestFullscreen) {
-        var request;
-        try { request = app.requestFullscreen(); } catch (e) { request = null; }
-        if (request && request.then) {
-          /* Show the overlay at once so the click feels instant, then let
-             true full screen take over when the browser grants it. If it is
-             refused, the overlay simply stays. */
-          openApp("overlay");
-          request.then(function () {
-            if (S.open) { S.openMode = "fullscreen"; app.classList.remove("grinch-overlay"); syncOpenButtons(); }
-            else if (document.fullscreenElement === app) document.exitFullscreen();
-          }).catch(function () { /* overlay fallback already in place */ });
-          return true;
-        }
-      }
-      openApp("overlay");
+      openApp();
       return true;
     }
 
@@ -1252,30 +1228,8 @@
 
     closeBtn.addEventListener("click", closeApp);
     document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && S.open && S.openMode === "overlay" &&
-          !document.fullscreenElement) {
+      if (event.key === "Escape" && S.open) {
         closeApp();
-      }
-    });
-    document.addEventListener("fullscreenchange", function () {
-      if (!document.fullscreenElement && S.open && S.openMode === "fullscreen") {
-        /* Esc or the browser exit: return to the page, session preserved. */
-        closeApp();
-      } else {
-        syncOpenButtons();
-      }
-    });
-
-    fullscreenBtn.addEventListener("click", function () {
-      if (document.fullscreenElement) { document.exitFullscreen(); return; }
-      if (app.requestFullscreen) {
-        app.requestFullscreen().then(function () {
-          if (S.open) { S.openMode = "fullscreen"; app.classList.remove("grinch-overlay"); syncOpenButtons(); }
-        }).catch(function () {
-          showNotice("Full screen was refused by the browser. The tool remains fully usable here.");
-        });
-      } else {
-        showNotice("This browser does not offer full screen for embedded tools.");
       }
     });
 

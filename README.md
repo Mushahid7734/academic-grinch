@@ -22,7 +22,7 @@ everything else lives in this repository and is served to the browser through js
 | File | Purpose |
 | --- | --- |
 | `widget.html` | Page stub pasted into Blogger: introduction, launch card (professor, icon, launch button), FAQ, credit line and structured data for search engines, plus a tiny script that lazy loads the stylesheet and engine when the card approaches the screen. |
-| `grinch.css` | All styles, scoped under `#grinch-app` and `.grinch-scope` (the launch card shares the character styles), including the character animations and the full screen and overlay layouts. |
+| `grinch.css` | All styles, scoped under `#grinch-app` and `.grinch-scope` (the launch card shares the character styles), including the character animations and the full viewport overlay layout. |
 | `grinch.js` | The engine and interface: rule matching, staged checking, Typo.js and LanguageTool wiring, DOCX marking, and the character state machine. Pure functions are exposed through a `module.exports` guard so Node tests can require the file. |
 | `rules.json` | The rule book: word rules, pattern rules, insults, verdicts, idle and praise lines, and the checking narration. Carries the `_meta` attribution block. |
 | `grinch-character.svg` | The original grumpy professor, hand coded as a shaded 2.5D cartoon SVG with separately animatable parts. Not based on any published character. |
@@ -38,17 +38,15 @@ fetch fails, a small built in pocket edition keeps the tool working and a notice
 
 ## Launching, full screen and closing
 
-Clicking "Launch Angry Academic Grinch" opens the checker full screen within the browser using
-the Fullscreen API. Where full screen is denied or unavailable, as on some mobile browsers, a
-fixed overlay covering the whole viewport stands in, with its own Close button. The overlay
-appears immediately on click and true full screen takes over when the browser grants it, so the
-launch never waits on a permission. If the assets have not finished loading when the button is
-clicked, the button shows a brief "Waking the Grinch..." loading state and the checker opens as
-soon as the engine has initialised.
+Clicking "Launch Angry Academic Grinch" opens the checker full screen within the browser
+window, as a fixed overlay covering the whole viewport with its own Close button. It stays
+inside the browser and never takes over the whole screen. The overlay appears immediately on
+click, so the launch never waits on a permission. If the assets have not finished loading when
+the button is clicked, the button shows a brief "Waking the Grinch..." loading state and the
+checker opens as soon as the engine has initialised.
 
 Esc or Close returns to the page. The text, results and settings are preserved exactly as left,
-and relaunching restores the same session. Inside the overlay, a Full screen button offers the
-true full screen mode; in true full screen, Esc and Close are the exits.
+and relaunching restores the same session.
 
 ## Checking, in stages
 
