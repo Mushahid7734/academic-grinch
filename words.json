@@ -1,4 +1,8 @@
-{"rules": [
-{"tag": "Register", "pattern": "\\b(?:gonna|wanna|gotta|kinda|sorta|stuff|things|a lot|lots of|big|huge|really|very|just|actually|basically|literally)\\b", "flags": "gi", "msg": "Informal or weak wording. It says little and sounds like speech.", "fix": "Choose a precise academic word, or cut it."},
-{"tag": "Vague claim", "pattern": "\\b(?:everyone knows|it is clear that|obviously|clearly|undoubtedly|in today's world|since the beginning of time)\\b", "flags": "gi", "msg": "A vague claim dressed as a fact. Evidence, please.", "fix": "Cite a source or qualify the claim."}
+{"rules":[
+{"tag":"Register","pattern":"\\b(?:gonna|wanna|gotta|kinda|sorta|stuff|things|a lot|lots of|big|huge|really|very|just|actually|basically|literally)\\b","flags":"gi","msg":"Informal or weak wording. It says little and sounds like speech.","fix":"Choose a precise academic word, or cut it."},
+{"tag":"Vague claim","pattern":"\\b(?:everyone knows|it is clear that|obviously|clearly|undoubtedly|in today's world|since the beginning of time)\\b","flags":"gi","msg":"A vague claim dressed as a fact. Evidence, please.","fix":"Cite a source or qualify the claim."},
+{"tag":"Words","pattern":"\\b(?:get|got|gets|getting)\\b","flags":"gi","msg":"Get is vague. It gets on my nerves.","fix":"Use obtain, receive, become or achieve, as appropriate."},
+{"tag":"Words","pattern":"\\b(?:good|bad|nice|important|interesting)\\b","flags":"gi","msg":"A vague evaluative word. Good how? Bad why?","fix":"Name the specific quality or evidence."},
+{"tag":"Words","pattern":"\\b(?:many|some|several|various)\\s+(?:people|students|researchers)\\b","flags":"gi","msg":"Vague quantity with vague people.","fix":"Give a number, proportion or named source."},
+{"tag":"Words","pattern":"\\b(?:thing|things|stuff|aspect|area)\\b","flags":"gi","msg":"Thing is not an academic noun.","fix":"Name the factor, issue, process or feature."}
 ]}
