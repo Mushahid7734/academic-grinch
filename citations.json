@@ -1,8 +1,12 @@
-{"rules":[
+{"meta":{"checks":50,"note":"Existing 6 rules (10 alternatives) plus 4 rules x 10. Nuance: secondary citation (cited in) is a last resort; find the original."},"rules":[
 {"tag":"Citations","pattern":"\\b(?:research shows|studies show|experts say|according to research|it is known that)\\b","flags":"gi","msg":"A claim about research with no named source. Who? Where? When?","fix":"Name the study and add a citation with year."},
 {"tag":"Citations","pattern":"\\([A-Z][A-Za-z]+\\)","flags":"g","msg":"Citation with a name but no year.","fix":"Add the year, for example (Smith, 2021)."},
 {"tag":"Citations","pattern":"\\bet al\\b(?!\\.)","flags":"gi","msg":"et al. needs its full stop.","fix":"Write et al."},
 {"tag":"Citations","pattern":"https?://\\S+","flags":"gi","msg":"A naked URL in the text.","fix":"Cite the author and year; put the URL in the reference list."},
 {"tag":"Citations","pattern":"\\b(?:Wikipedia|Google|the internet)\\b","flags":"gi","msg":"That is not a scholarly source.","fix":"Find the original academic source."},
-{"tag":"Citations","pattern":"\\(\\d{4}\\)","flags":"g","msg":"Citation with a year but no author.","fix":"Add the author surname before the year."}
+{"tag":"Citations","pattern":"\\(\\d{4}\\)","flags":"g","msg":"Citation with a year but no author.","fix":"Add the author surname before the year."},
+{"tag":"Citations","pattern":"\\b(?:according to some|some researchers|many scholars|critics argue|research suggests|evidence shows|data shows|findings show|results prove|studies prove)\\b","flags":"gi","msg":"Anonymous authority. Some researchers are not a citation.","fix":"Name the researchers, year, and page where a quotation or specific claim is used."},
+{"tag":"Citations","pattern":"\\b(?:quoted in|cited in|as cited|cited by|quoted by|via secondary|secondary source|original source|primary source|peer reviewed source)\\b","flags":"gi","msg":"Secondary citation or source-type claim needs checking against the original.","fix":"Read and cite the original where possible; otherwise give both sources in full."},
+{"tag":"Citations","pattern":"\\b(?:ibid|op cit|loc cit|passim|ff\\.|p\\.\\d|pp\\.\\d|vol\\.|no\\.|ed\\.)\\b","flags":"gi","msg":"Latin or abbreviated citation apparatus: check house style and spacing.","fix":"Use the required style consistently: p. 12, pp. 12-14, vol. 3, ed."},
+{"tag":"Citations","pattern":"\\b(?:accessed on|retrieved from|available at|doi:|isbn|issn|reference list|bibliography|works cited|in press)\\b","flags":"gi","msg":"Reference-list element in the body text, or a style term used loosely.","fix":"Keep retrieval details in the reference list; distinguish bibliography from works cited."}
 ]}
