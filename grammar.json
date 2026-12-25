@@ -1,0 +1,6 @@
+{"rules": [
+{"tag": "Grammar", "pattern": "\\b(\\w+)\\s+\\1\\b", "flags": "gi", "msg": "A repeated word. Even the Grinch only says things once.", "fix": "Delete one."},
+{"tag": "Grammar", "pattern": "\\b(?:he|she|it)\\s+(?:have|are|were|do)\\b", "flags": "gi", "msg": "Subject and verb disagree. They should at least be on speaking terms.", "fix": "Use has, is, was or does."},
+{"tag": "Grammar", "pattern": "\\b(?:they|we|you)\\s+(?:has|is|was|does)\\b", "flags": "gi", "msg": "Subject and verb disagree.", "fix": "Use have, are, were or do."},
+{"tag": "Grammar", "pattern": "\\b(?:their|there|they're)\\b(?=\\s+(?:is|are|was|were)\\b)", "flags": "gi", "msg": "Check their, there and they are. Three words, three jobs.", "fix": "Use the one that matches the meaning."}
+]}
