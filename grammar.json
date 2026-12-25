@@ -1,6 +1,10 @@
-{"rules": [
-{"tag": "Grammar", "pattern": "\\b(\\w+)\\s+\\1\\b", "flags": "gi", "msg": "A repeated word. Even the Grinch only says things once.", "fix": "Delete one."},
-{"tag": "Grammar", "pattern": "\\b(?:he|she|it)\\s+(?:have|are|were|do)\\b", "flags": "gi", "msg": "Subject and verb disagree. They should at least be on speaking terms.", "fix": "Use has, is, was or does."},
-{"tag": "Grammar", "pattern": "\\b(?:they|we|you)\\s+(?:has|is|was|does)\\b", "flags": "gi", "msg": "Subject and verb disagree.", "fix": "Use have, are, were or do."},
-{"tag": "Grammar", "pattern": "\\b(?:their|there|they're)\\b(?=\\s+(?:is|are|was|were)\\b)", "flags": "gi", "msg": "Check their, there and they are. Three words, three jobs.", "fix": "Use the one that matches the meaning."}
+{"rules":[
+{"tag":"Grammar","pattern":"\\b(\\w+)\\s+\\1\\b","flags":"gi","msg":"A repeated word. Even the Grinch only says things once.","fix":"Delete one."},
+{"tag":"Grammar","pattern":"\\b(?:he|she|it)\\s+(?:have|are|were|do)\\b","flags":"gi","msg":"Subject and verb disagree. They should at least be on speaking terms.","fix":"Use has, is, was or does."},
+{"tag":"Grammar","pattern":"\\b(?:they|we|you)\\s+(?:has|is|was|does)\\b","flags":"gi","msg":"Subject and verb disagree.","fix":"Use have, are, were or do."},
+{"tag":"Grammar","pattern":"\\b(?:their|there|they're)\\b(?=\\s+(?:is|are|was|were)\\b)","flags":"gi","msg":"Check their, there and they are. Three words, three jobs.","fix":"Use the one that matches the meaning."},
+{"tag":"Grammar","pattern":"\\ba\\s+(?:hour|honest|heir)\\b|\\ban\\s+(?:university|unit|one|european)\\b","flags":"gi","msg":"A or an is wrong. The article is sulking.","fix":"Use an before a vowel sound, a before a consonant sound."},
+{"tag":"Grammar","pattern":"\\b(?:students|people|children|results|studies)\\s+(?:was|has|is)\\b","flags":"gi","msg":"Plural subject, singular verb. A mismatch.","fix":"Use were, have or are."},
+{"tag":"Grammar","pattern":"\\bmore\\s+(?:better|worse|easier|harder)\\b|\\bmost\\s+(?:best|worst)\\b","flags":"gi","msg":"Double comparative. More better is not better.","fix":"Use better, worse, easiest or hardest alone."},
+{"tag":"Grammar","pattern":"\\bcould of\\b|\\bshould of\\b|\\bwould of\\b","flags":"gi","msg":"Could of is a hearing error in writing.","fix":"Write could have, should have or would have."}
 ]}
