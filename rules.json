@@ -1,15 +1,12 @@
-{
-  "rules": [
-    {"tag": "Register", "pattern": "\\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't|it's|that's|there's|we're|you're|they're|i'm|let's)\\b", "flags": "gi", "msg": "A contraction in academic writing. The group chat has leaked into the essay.", "fix": "Write the full form."},
-    {"tag": "Register", "pattern": "\\b(?:I|we|you|my|our|your)\\b", "flags": "g", "msg": "First or second person. The essay is not a diary, and the reader is not your friend.", "fix": "Use a neutral construction, such as \"This essay argues\"."},
-    {"tag": "Register", "pattern": "\\b(?:gonna|wanna|gotta|kinda|sorta|stuff|things|a lot|lots of|big|huge|really|very|just|actually|basically|literally)\\b", "flags": "gi", "msg": "Informal or weak wording. It says little and sounds like speech.", "fix": "Choose a precise academic word, or cut it."},
-    {"tag": "Vague claim", "pattern": "\\b(?:everyone knows|it is clear that|obviously|clearly|undoubtedly|in today's world|since the beginning of time)\\b", "flags": "gi", "msg": "A vague claim dressed as a fact. Evidence, please.", "fix": "Cite a source or qualify the claim."},
-    {"tag": "Wordiness", "pattern": "\\b(?:due to the fact that|in order to|in the event that|at this point in time|has the ability to|in spite of the fact that)\\b", "flags": "gi", "msg": "Wordiness. Six words doing the work of one.", "fix": "Shorten it: because, to, if, now, can, although."},
-    {"tag": "Grammar", "pattern": "\\b(\\w+)\\s+\\1\\b", "flags": "gi", "msg": "A repeated word. Even the Grinch only says things once.", "fix": "Delete one."},
-    {"tag": "Grammar", "pattern": "\\b(?:he|she|it)\\s+(?:have|are|were|do)\\b", "flags": "gi", "msg": "Subject and verb disagree. They should at least be on speaking terms.", "fix": "Use has, is, was or does."},
-    {"tag": "Grammar", "pattern": "\\b(?:they|we|you)\\s+(?:has|is|was|does)\\b", "flags": "gi", "msg": "Subject and verb disagree.", "fix": "Use have, are, were or do."},
-    {"tag": "Grammar", "pattern": "\\b(?:their|there|they're)\\b(?=\\s+(?:is|are|was|were)\\b)", "flags": "gi", "msg": "Check their, there and they are. Three words, three jobs.", "fix": "Use the one that matches the meaning."}
-  ],
-  "gb": {"organize": "organise", "organized": "organised", "behavior": "behaviour", "color": "colour", "center": "centre", "analyze": "analyse", "program": "programme (unless computing)"},
-  "us": {"organise": "organize", "organised": "organized", "behaviour": "behavior", "colour": "color", "centre": "center", "analyse": "analyze"}
-}
+{"rules":[
+{"tag":"Register","pattern":"\\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't|it's|that's|there's|we're|you're|they're|i'm|let's)\\b","flags":"gi","msg":"A contraction in academic writing.","fix":"Write the full form."},
+{"tag":"Register","pattern":"\\b(?:I|we|you|my|our|your)\\b","flags":"g","msg":"First or second person.","fix":"Use a neutral construction."},
+{"tag":"Register","pattern":"\\b(?:gonna|wanna|stuff|things|a lot|big|huge|really|very|just|actually|basically|literally)\\b","flags":"gi","msg":"Informal or weak wording.","fix":"Choose a precise academic word."},
+{"tag":"Vague claim","pattern":"\\b(?:everyone knows|obviously|clearly|undoubtedly|research shows|studies show)\\b","flags":"gi","msg":"A vague claim dressed as a fact.","fix":"Cite a named source."},
+{"tag":"Wordiness","pattern":"\\b(?:due to the fact that|in order to|at this point in time|has the ability to)\\b","flags":"gi","msg":"Wordiness.","fix":"Shorten it."},
+{"tag":"Grammar","pattern":"\\b(\\w+)\\s+\\1\\b","flags":"gi","msg":"A repeated word.","fix":"Delete one."},
+{"tag":"Grammar","pattern":"\\b(?:they|we|you)\\s+(?:has|is|was|does)\\b","flags":"gi","msg":"Subject and verb disagree.","fix":"Use have, are, were or do."},
+{"tag":"Punctuation","pattern":"[!?]{2,}","flags":"g","msg":"Repeated punctuation.","fix":"Use one mark."},
+{"tag":"Citations","pattern":"\\([A-Z][A-Za-z]+\\)","flags":"g","msg":"Citation with no year.","fix":"Add the year."},
+{"tag":"Style","pattern":"\\b(?:utilize|utilise|in terms of|a number of)\\b","flags":"gi","msg":"Inflated phrasing.","fix":"Use use or several."}
+],"gb":{"organize":"organise","behavior":"behaviour","color":"colour","center":"centre","analyze":"analyse","utilize":"utilise","recognize":"recognise"},"us":{"organise":"organize","behaviour":"behavior","colour":"color","centre":"center","analyse":"analyze","utilise":"utilize","recognise":"recognize"}}
