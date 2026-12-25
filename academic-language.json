@@ -1,0 +1,4 @@
+{"rules": [
+{"tag": "Register", "pattern": "\\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't|it's|that's|there's|we're|you're|they're|i'm|let's)\\b", "flags": "gi", "msg": "A contraction. Fine in conversation, sloppy in a thesis.", "fix": "Write it in full."},
+{"tag": "Tone", "pattern": "\\b(?:I|we|you|my|our|your)\\b", "flags": "g", "msg": "Personal pronouns. Check your department's house style.", "fix": "Use a passive or impersonal form if required."}
+]}
