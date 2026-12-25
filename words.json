@@ -1,4 +1,4 @@
 {"rules": [
-{"tag": "Informal", "pattern": "\\b(?:gonna|wanna|gotta|kinda|sorta|yeah|stuff|things|lots of|a lot|big|huge|really|very|just|actually|basically)\\b", "flags": "gi", "msg": "Informal or filler wording.", "fix": "Choose a precise academic alternative."},
-{"tag": "Vague", "pattern": "\\b(?:some|many|various|several|often|usually|generally|it is said|research shows|studies show|experts say)\\b", "flags": "gi", "msg": "Vague claim. Who? How many? Since when?", "fix": "Name the source or give a figure."}
+{"tag": "Register", "pattern": "\\b(?:gonna|wanna|gotta|kinda|sorta|stuff|things|a lot|lots of|big|huge|really|very|just|actually|basically|literally)\\b", "flags": "gi", "msg": "Informal or weak wording. It says little and sounds like speech.", "fix": "Choose a precise academic word, or cut it."},
+{"tag": "Vague claim", "pattern": "\\b(?:everyone knows|it is clear that|obviously|clearly|undoubtedly|in today's world|since the beginning of time)\\b", "flags": "gi", "msg": "A vague claim dressed as a fact. Evidence, please.", "fix": "Cite a source or qualify the claim."}
 ]}
