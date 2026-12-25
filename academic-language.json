@@ -1,4 +1,8 @@
-{"rules": [
-{"tag": "Register", "pattern": "\\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't|it's|that's|there's|we're|you're|they're|i'm|let's)\\b", "flags": "gi", "msg": "A contraction in academic writing. The group chat has leaked into the essay.", "fix": "Write the full form."},
-{"tag": "Register", "pattern": "\\b(?:I|we|you|my|our|your)\\b", "flags": "g", "msg": "First or second person. The essay is not a diary, and the reader is not your friend.", "fix": "Use a neutral construction, such as \"This essay argues\"."}
+{"rules":[
+{"tag":"Register","pattern":"\\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't|it's|that's|there's|we're|you're|they're|i'm|let's)\\b","flags":"gi","msg":"A contraction in academic writing. The group chat has leaked into the essay.","fix":"Write the full form."},
+{"tag":"Register","pattern":"\\b(?:I|we|you|my|our|your)\\b","flags":"g","msg":"First or second person. The essay is not a diary, and the reader is not your friend.","fix":"Use a neutral construction, such as This essay argues."},
+{"tag":"Register","pattern":"\\b(?:kids|guys|yeah|okay|ok|cool|awesome|terrible|amazing)\\b","flags":"gi","msg":"Informal register. The seminar room is not the playground.","fix":"Use children, participants, acceptable or significant, as appropriate."},
+{"tag":"Register","pattern":"\\b(?:in my opinion|I think|I believe|I feel)\\b","flags":"gi","msg":"Personal opinion without evidence.","fix":"Argue from evidence: The evidence suggests..."},
+{"tag":"Register","pattern":"\\b(?:a lot of|lots of|loads of|tons of)\\b","flags":"gi","msg":"Informal quantity.","fix":"Use many, numerous, or give a figure."},
+{"tag":"Register","pattern":"\\?","flags":"g","msg":"A question in academic writing can sound rhetorical.","fix":"State the research question or claim directly."}
 ]}
