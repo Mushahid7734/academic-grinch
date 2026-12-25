@@ -1,10 +1,10 @@
 {
   "name": "Academic Grinch",
-  "svg": "colored__1.svg",
+  "svg": "svgwaves_io_grinch__2.svg",
   "width": 150,
   "height": 170,
   "stageHeight": 200,
-  "animations": {"idle": {"bobMs": 2400, "bobPx": 3}, "expressionCycleMs": 2400, "respectReducedMotion": true, "bubbleBeside": true, "stationary": true, "keyframes": {"grinchGlare": "slow dip", "grinchStomp": "stomp", "grinchShake": "shake"}},
+  "animations": {"idle": {"bobMs": 2400, "bobPx": 3}, "expressionCycleMs": 2400, "respectReducedMotion": true, "bubbleBeside": true, "stationary": true},
   "expressions": [
     {"name": "angry", "pose": "translateY(2px) rotate(-4deg) scale(1.03)", "filter": "saturate(1.15) contrast(1.05)", "animation": "grinchGlare 1.6s ease-in-out infinite"},
     {"name": "moreAngry", "pose": "translateX(4px) rotate(6deg) scale(1.07)", "filter": "saturate(1.25) contrast(1.1)", "animation": "grinchGlare 1.1s ease-in-out infinite"},
