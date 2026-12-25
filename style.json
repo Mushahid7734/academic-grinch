@@ -1,3 +1,8 @@
-{"rules": [
-{"tag": "Wordiness", "pattern": "\\b(?:due to the fact that|in order to|in the event that|at this point in time|has the ability to|in spite of the fact that)\\b", "flags": "gi", "msg": "Wordiness. Six words doing the work of one.", "fix": "Shorten it: because, to, if, now, can, although."}
+{"rules":[
+{"tag":"Wordiness","pattern":"\\b(?:due to the fact that|in order to|in the event that|at this point in time|has the ability to|in spite of the fact that)\\b","flags":"gi","msg":"Wordiness. Six words doing the work of one.","fix":"Shorten it: because, to, if, now, can, although."},
+{"tag":"Style","pattern":"\\b(?:utilize|utilise|in terms of|with regard to|in relation to|a number of)\\b","flags":"gi","msg":"Inflated phrasing. The sentence is wearing a suit two sizes too big.","fix":"Use use, about, or several."},
+{"tag":"Style","pattern":"\\b(?:it is important to note that|it should be noted that|needless to say)\\b","flags":"gi","msg":"Throat-clearing before the point.","fix":"Delete it and make the point."},
+{"tag":"Style","pattern":"\\b(?:very|really|extremely|highly|totally|completely)\\s+\\w+","flags":"gi","msg":"Intensifier doing no measurable work.","fix":"Give evidence or choose a stronger precise word."},
+{"tag":"Style","pattern":"\\b(?:was|were|is|are|been)\\s+\\w+ed\\s+by\\b","flags":"gi","msg":"Passive voice. Who did it? The sentence will not say.","fix":"Name the actor where it matters."},
+{"tag":"Style","pattern":"\\b(?:firstly|secondly|thirdly|lastly)\\b","flags":"gi","msg":"Clunky listing adverb.","fix":"Use first, second, third or finally."}
 ]}
