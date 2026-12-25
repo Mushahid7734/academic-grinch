@@ -1,0 +1,3 @@
+{"rules": [
+{"tag": "Wordiness", "pattern": "\\b(?:due to the fact that|in order to|in the event that|at this point in time|has the ability to|in spite of the fact that)\\b", "flags": "gi", "msg": "Wordiness. Six words doing the work of one.", "fix": "Shorten it: because, to, if, now, can, although."}
+]}
