@@ -1,1 +1,8 @@
-{"rules": []}
+{"rules":[
+{"tag":"Punctuation","pattern":"\\s+[,.!?;:]","flags":"g","msg":"Space before punctuation. It is drifting away from its word.","fix":"Remove the space before the punctuation mark."},
+{"tag":"Punctuation","pattern":"[!?]{2,}","flags":"g","msg":"Repeated exclamation or question marks. This is not a text message.","fix":"Use one mark, or rewrite as a statement."},
+{"tag":"Punctuation","pattern":"\\.\\.\\.(?!\\.)","flags":"g","msg":"Ellipsis in academic writing suggests trailing thought.","fix":"Finish the sentence or cite the omission properly."},
+{"tag":"Punctuation","pattern":"[a-z],[a-z]","flags":"g","msg":"Comma with no space after it.","fix":"Add a space after the comma."},
+{"tag":"Punctuation","pattern":"\\b(?:however|therefore|moreover|furthermore)\\s+(?=[a-z])","flags":"gi","msg":"A linking adverb at the start usually needs a comma after it.","fix":"Add a comma: However, ..."},
+{"tag":"Punctuation","pattern":"\\([^)]{80,}\\)","flags":"g","msg":"A very long bracketed aside. The sentence is hiding.","fix":"Move it into the main sentence or a footnote."}
+]}
