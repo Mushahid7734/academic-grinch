@@ -1,0 +1,21 @@
+{
+  "name": "Academic Grinch",
+  "svg": "grinch-character.svg",
+  "width": 90,
+  "height": 100,
+  "stageHeight": 110,
+  "animations": {
+    "walk": {"durationMs": 7000, "direction": "alternate", "easing": "ease-in-out", "flipAtEnds": true},
+    "bob": {"durationMs": 450, "distancePx": 3},
+    "blink": {"durationMs": 3200},
+    "armSwing": {"durationMs": 450, "degrees": 18},
+    "expressionCycleMs": 2400,
+    "respectReducedMotion": true
+  },
+  "expressions": [
+    {"name": "annoyed", "mouth": "M42 62 Q60 54 78 62", "brows": "rotate(6 60 38)", "eyes": "scale(1 0.75)"},
+    {"name": "furious", "mouth": "M42 66 Q60 52 78 66", "brows": "rotate(14 60 38)", "eyes": "scale(1 0.55)"},
+    {"name": "suspicious", "mouth": "M46 62 Q62 58 76 60", "brows": "rotate(-6 60 38)", "eyes": "scale(1 0.85)"},
+    {"name": "pleased", "mouth": "M42 58 Q60 70 78 58", "brows": "rotate(-10 60 38)", "eyes": "scale(1 1)"}
+  ]
+}
