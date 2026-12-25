@@ -1,0 +1,4 @@
+{"rules": [
+{"tag": "Informal", "pattern": "\\b(?:gonna|wanna|gotta|kinda|sorta|yeah|stuff|things|lots of|a lot|big|huge|really|very|just|actually|basically)\\b", "flags": "gi", "msg": "Informal or filler wording.", "fix": "Choose a precise academic alternative."},
+{"tag": "Vague", "pattern": "\\b(?:some|many|various|several|often|usually|generally|it is said|research shows|studies show|experts say)\\b", "flags": "gi", "msg": "Vague claim. Who? How many? Since when?", "fix": "Name the source or give a figure."}
+]}
