@@ -3,26 +3,37 @@
   "svg": "svgwaves_io_grinch__2.svg",
   "secondarySvg": "svgwaves_io_grinch.svg",
   "width": 150,
-  "height": 210,
+  "height": 215,
   "stageHeight": 230,
-  "colours": {"faceGreen": "#7ac74f", "hatRed": "#d92323", "fur": "#ffffff", "bodyGreen": "#5da33a", "bodyShade": "#3f7d28"},
-  "animations": {"idle": {"bobMs": 2400, "bobPx": 3}, "expressionCycleMs": 2400, "respectReducedMotion": true, "bubbleBeside": true},
+  "colours": {"faceGreen": "#7ac74f", "hatRed": "#d92323", "fur": "#ffffff", "bodyGreen": "#5da33a", "bodyShade": "#3f7d28", "bodyGradient": "linear-gradient(160deg,#8fd35f,#5da33a 55%,#3f7d28)"},
+  "animations": {
+    "idle": {"bobMs": 2400, "bobPx": 3},
+    "expressionCycleMs": 2400,
+    "respectReducedMotion": true,
+    "bubbleBeside": true,
+    "stationary": true,
+    "keyframes": {
+      "grinchGlare": "slow margin-top dip, 1.1s to 1.6s",
+      "grinchStomp": "margin-top stomp, 0.5s, 4 repeats",
+      "grinchShake": "margin-left shake, 0.32s, 6 repeats"
+    }
+  },
   "expressions": [
-    {"name": "pleased", "pose": "translateY(-6px) rotate(-2deg) scale(1.04)", "bodyPose": "translateY(-3px) rotate(-1deg)", "filter": "saturate(1.15) brightness(1.05)"},
-    {"name": "suspicious", "pose": "translateX(4px) rotate(5deg) scale(1.02)", "bodyPose": "rotate(2deg)", "filter": "saturate(1.05)"},
-    {"name": "annoyed", "pose": "translateY(3px) rotate(-6deg) scale(1.06)", "bodyPose": "translateY(2px) rotate(-3deg)", "filter": "saturate(1.2) contrast(1.05)"},
-    {"name": "furious", "pose": "translateY(5px) rotate(3deg) scale(1.12)", "bodyPose": "translateY(4px) rotate(2deg) scale(1.03)", "filter": "saturate(1.35) contrast(1.12) hue-rotate(-8deg)"}
+    {"name": "angry", "mood": "least angry, never happy", "pose": "translateY(2px) rotate(-4deg) scale(1.03)", "bodyPose": "rotate(-2deg)", "filter": "saturate(1.15) contrast(1.05)", "animation": "grinchGlare 1.6s ease-in-out infinite"},
+    {"name": "moreAngry", "mood": "more angry", "pose": "translateX(4px) rotate(6deg) scale(1.07)", "bodyPose": "rotate(3deg)", "filter": "saturate(1.25) contrast(1.1)", "animation": "grinchGlare 1.1s ease-in-out infinite"},
+    {"name": "furious", "mood": "furious", "pose": "translateY(5px) rotate(-8deg) scale(1.11)", "bodyPose": "translateY(3px) rotate(-4deg) scale(1.02)", "filter": "saturate(1.4) contrast(1.15) hue-rotate(-6deg)", "animation": "grinchStomp .5s ease-in-out 4"},
+    {"name": "livid", "mood": "livid", "pose": "translateY(7px) rotate(4deg) scale(1.16)", "bodyPose": "translateY(5px) rotate(3deg) scale(1.05)", "filter": "saturate(1.55) contrast(1.2) hue-rotate(-12deg)", "animation": "grinchShake .32s ease-in-out 6"}
   ],
   "speech": {
     "idle": "Paste something. I dare you.",
-    "typing": ["I can hear those mistakes forming.", "Typing already? Bold.", "Hmm. Suspicious.", "Keep going. I am judging quietly."],
-    "mistakes": ["{count} mistakes. My eyebrows hurt.", "{count} issues. Even the margins are embarrassed."],
-    "clean": "No mistakes? I shall pretend not to be impressed.",
+    "typing": ["I can hear those mistakes forming.", "Typing already? Bold. Foolish, but bold.", "That comma is already trembling.", "Keep typing. I am sharpening my red pen.", "Hmm. That sentence smells informal.", "Grammar is watching. So am I. Angrily."],
+    "mistakes": ["{count} mistakes. My eyebrows hurt.", "{count} issues. Even the margins are embarrassed.", "{count} problems. I need a bigger red pen."],
+    "clean": "No mistakes? I am still angry. Do not celebrate.",
     "score": [
-      {"min": 90, "expression": "pleased", "text": "Score {score}. Acceptable. Almost suspiciously acceptable."},
-      {"min": 70, "expression": "suspicious", "text": "Score {score}. Survivable, with bruises."},
-      {"min": 40, "expression": "annoyed", "text": "Score {score}. The essay is limping."},
-      {"min": 0, "expression": "furious", "text": "Score {score}. I need to sit down."}
+      {"min": 90, "expression": "angry", "text": "Score {score}. Acceptable. I remain angry on principle."},
+      {"min": 70, "expression": "moreAngry", "text": "Score {score}. Survivable, with bruises. Fix it."},
+      {"min": 40, "expression": "furious", "text": "Score {score}. The essay is limping. I am stomping."},
+      {"min": 0, "expression": "livid", "text": "Score {score}. I need to sit down before I explode."}
     ]
   }
 }
