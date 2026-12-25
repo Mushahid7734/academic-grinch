@@ -1,9 +1,9 @@
 {
   "rules": [
-    {"tag": "Register", "pattern": "\\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't|it's|that's|there's|we're|you're|they're|i'm|let's)\\b", "flags": "gi", "msg": "A contraction. Fine in conversation, sloppy in a thesis.", "fix": "Write it in full."},
-    {"tag": "Tone", "pattern": "\\b(?:I|we|you|my|our|your)\\b", "flags": "g", "msg": "Personal pronouns. Check your department's house style.", "fix": "Use a passive or impersonal form if required."},
-    {"tag": "Informal", "pattern": "\\b(?:gonna|wanna|gotta|kinda|sorta|yeah|stuff|things|lots of|a lot|big|huge|really|very|just|actually|basically)\\b", "flags": "gi", "msg": "Informal or filler wording.", "fix": "Choose a precise academic alternative."},
-    {"tag": "Vague", "pattern": "\\b(?:some|many|various|several|often|usually|generally|it is said|research shows|studies show|experts say)\\b", "flags": "gi", "msg": "Vague claim. Who? How many? Since when?", "fix": "Name the source or give a figure."},
+    {"tag": "Register", "pattern": "\\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't|it's|that's|there's|we're|you're|they're|i'm|let's)\\b", "flags": "gi", "msg": "A contraction in academic writing. The group chat has leaked into the essay.", "fix": "Write the full form."},
+    {"tag": "Register", "pattern": "\\b(?:I|we|you|my|our|your)\\b", "flags": "g", "msg": "First or second person. The essay is not a diary, and the reader is not your friend.", "fix": "Use a neutral construction, such as \"This essay argues\"."},
+    {"tag": "Register", "pattern": "\\b(?:gonna|wanna|gotta|kinda|sorta|stuff|things|a lot|lots of|big|huge|really|very|just|actually|basically|literally)\\b", "flags": "gi", "msg": "Informal or weak wording. It says little and sounds like speech.", "fix": "Choose a precise academic word, or cut it."},
+    {"tag": "Vague claim", "pattern": "\\b(?:everyone knows|it is clear that|obviously|clearly|undoubtedly|in today's world|since the beginning of time)\\b", "flags": "gi", "msg": "A vague claim dressed as a fact. Evidence, please.", "fix": "Cite a source or qualify the claim."},
     {"tag": "Wordiness", "pattern": "\\b(?:due to the fact that|in order to|in the event that|at this point in time|has the ability to|in spite of the fact that)\\b", "flags": "gi", "msg": "Wordiness. Six words doing the work of one.", "fix": "Shorten it: because, to, if, now, can, although."},
     {"tag": "Grammar", "pattern": "\\b(\\w+)\\s+\\1\\b", "flags": "gi", "msg": "A repeated word. Even the Grinch only says things once.", "fix": "Delete one."},
     {"tag": "Grammar", "pattern": "\\b(?:he|she|it)\\s+(?:have|are|were|do)\\b", "flags": "gi", "msg": "Subject and verb disagree. They should at least be on speaking terms.", "fix": "Use has, is, was or does."},
