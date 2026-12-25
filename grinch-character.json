@@ -1,21 +1,28 @@
 {
   "name": "Academic Grinch",
-  "svg": "grinch-character.svg",
-  "width": 140,
-  "height": 155,
-  "stageHeight": 220,
-  "animations": {"walk": {"durationMs": 14000, "direction": "alternate", "easing": "ease-in-out", "flipAtEnds": true, "bubbleFollows": true}, "bob": {"durationMs": 800, "distancePx": 3}, "blink": {"durationMs": 3200}, "armSwing": {"durationMs": 800, "degrees": 16}, "expressionCycleMs": 2400, "respectReducedMotion": true},
+  "svg": "svgwaves_io_grinch__2.svg",
+  "secondarySvg": "svgwaves_io_grinch.svg",
+  "width": 150,
+  "height": 210,
+  "stageHeight": 230,
+  "colours": {"faceGreen": "#7ac74f", "hatRed": "#d92323", "fur": "#ffffff", "bodyGreen": "#5da33a", "bodyShade": "#3f7d28"},
+  "animations": {"idle": {"bobMs": 2400, "bobPx": 3}, "expressionCycleMs": 2400, "respectReducedMotion": true, "bubbleBeside": true},
   "expressions": [
-    {"name": "annoyed", "mouth": "M42 62 Q60 54 78 62", "brows": "rotate(6 60 38)"},
-    {"name": "furious", "mouth": "M42 66 Q60 52 78 66", "brows": "rotate(14 60 38)"},
-    {"name": "suspicious", "mouth": "M46 62 Q62 58 76 60", "brows": "rotate(-6 60 38)"},
-    {"name": "pleased", "mouth": "M42 58 Q60 70 78 58", "brows": "rotate(-10 60 38)"}
+    {"name": "pleased", "pose": "translateY(-6px) rotate(-2deg) scale(1.04)", "bodyPose": "translateY(-3px) rotate(-1deg)", "filter": "saturate(1.15) brightness(1.05)"},
+    {"name": "suspicious", "pose": "translateX(4px) rotate(5deg) scale(1.02)", "bodyPose": "rotate(2deg)", "filter": "saturate(1.05)"},
+    {"name": "annoyed", "pose": "translateY(3px) rotate(-6deg) scale(1.06)", "bodyPose": "translateY(2px) rotate(-3deg)", "filter": "saturate(1.2) contrast(1.05)"},
+    {"name": "furious", "pose": "translateY(5px) rotate(3deg) scale(1.12)", "bodyPose": "translateY(4px) rotate(2deg) scale(1.03)", "filter": "saturate(1.35) contrast(1.12) hue-rotate(-8deg)"}
   ],
   "speech": {
     "idle": "Paste something. I dare you.",
     "typing": ["I can hear those mistakes forming.", "Typing already? Bold.", "Hmm. Suspicious.", "Keep going. I am judging quietly."],
-    "mistakes": ["{count} mistakes. My eyebrows hurt.", "{count} issues. Even the margins are embarrassed.", "{count} mistakes. Did the dictionary retire?"],
+    "mistakes": ["{count} mistakes. My eyebrows hurt.", "{count} issues. Even the margins are embarrassed."],
     "clean": "No mistakes? I shall pretend not to be impressed.",
-    "score": [{"min": 90, "expression": "pleased", "text": "Score {score}. Acceptable. Almost suspiciously acceptable."}, {"min": 70, "expression": "suspicious", "text": "Score {score}. Survivable, with bruises."}, {"min": 40, "expression": "annoyed", "text": "Score {score}. The essay is limping."}, {"min": 0, "expression": "furious", "text": "Score {score}. I need to sit down."}]
+    "score": [
+      {"min": 90, "expression": "pleased", "text": "Score {score}. Acceptable. Almost suspiciously acceptable."},
+      {"min": 70, "expression": "suspicious", "text": "Score {score}. Survivable, with bruises."},
+      {"min": 40, "expression": "annoyed", "text": "Score {score}. The essay is limping."},
+      {"min": 0, "expression": "furious", "text": "Score {score}. I need to sit down."}
+    ]
   }
 }
