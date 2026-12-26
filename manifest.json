@@ -1,0 +1,20 @@
+{
+"name":"Academic Grinch",
+"version":2,
+"baseUrl":"https://raw.githubusercontent.com/Mushahid7734/academic-grinch/main/",
+"fetch":{"method":"GET","cache":"no-cache","note":"Fetch manifest.json first, then only the files whose toggles are on. Each rule file is {meta, rules:[{tag,pattern,flags,msg,fix}]} except spelling.json, which holds US/GB pairs."},
+"freeLimit":{"characters":2000,"words":350,"note":"Free checks run on the first 2000 characters; show a limit notice rather than silently truncating, and never count the sample text against the limit."},
+"sample":{"title":"Try the Grinch","text":"Research shows that alot of students can't organize there work properly. The data was collected by the team, and the results proves that feedback effects learning, etc. Each of the students have a different opinion, which is very important to note.","expectedCategories":["grammar","academic","punctuation","spelling","style","words","citations"]},
+"toggles":{
+"grammar":{"label":"Grammar","default":true,"file":"grammar.json","rules":30,"checks":300},
+"academic":{"label":"Academic language","default":true,"file":"academic-language.json","rules":30,"checks":300},
+"punctuation":{"label":"Punctuation","default":true,"file":"punctuation.json","rules":30,"checks":300},
+"spelling":{"label":"Spelling (GB/US)","default":true,"file":"spelling.json","pairs":300,"checks":300,"variety":"gb"},
+"style":{"label":"Style","default":true,"file":"style.json","rules":20,"checks":200},
+"words":{"label":"Confusable words","default":true,"file":"words.json","rules":20,"checks":200},
+"citations":{"label":"Citations","default":true,"file":"citations.json","rules":20,"checks":150},
+"character":{"label":"Grinch character","default":true,"file":"grinch-character.json","comments":7,"commentVariants":21}
+},
+"totals":{"ruleObjects":150,"spellingPairs":300,"checks":1750,"note":"True counts: checks sum the alternatives in each file (citations 150 because its first six rules share 10 alternatives); spelling pairs counted once."},
+"nuance":"Flags are prompts to check, not verdicts: passive voice, sentence-initial But, singular they, present-tense reporting and quoted spelling can all be correct in context."
+}
