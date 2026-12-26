@@ -19,4 +19,12 @@
 "punctuation":"Punctuation is traffic control for meaning, not decoration for pauses.",
 "style":"Cut words that add bulk without adding thought; keep words that carry nuance.",
 "citations":"A citation is a promise that the reader can check you. Keep it.",
-"words":"Confusables are flagged for checking because context, not spelling alone, decides."}}
+"words":"Confusables are flagged for checking because context, not spelling alone, decides."},
+"commentVariants":{
+"spelling":["One variety, start to finish: mixing GB and US looks like two authors fighting.","A correct spelling in the wrong variety is still an inconsistency.","Quoted titles keep their spelling; your prose keeps yours."],
+"grammar":["Find the subject, ignore the crowd between it and the verb.","Agreement is not pedantry; it tells the reader who did what.","A fragment can be a choice. An accidental one is just missing furniture."],
+"academic":["Hedge the interpretation, state the method plainly.","Formal does not mean inflated; precise beats grand.","Your stance should be visible, not shouted."],
+"punctuation":["Commas separate; they do not glue independent clauses together.","A semicolon is a hinge, not a decoration.","If the apostrophe is guessing, the possessive is losing."],
+"style":["Cut the intensifier, keep the evidence.","Passive is a tool; hiding the actor is the misuse.","Short is not always clear, and long is not always scholarly."],
+"citations":["Cite the claim where the reader meets it, not three paragraphs later.","A quotation without a page is a rumour with punctuation.","Correlation cited as causation makes my eyebrows file a complaint."],
+"words":["Effect is usually the noun, affect the verb, and context is the judge.","Imply sends, infer receives; do not reverse the post.","Fewer for things you can count, less for the rest of the mess."]}}
